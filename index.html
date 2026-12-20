@@ -1,0 +1,1826 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3DLAB – Innovative 3D-Druck-Produkte & individuelle 3D-Drucke</title>
+<meta name="description" content="3DLAB fertigt innovative 3D-gedruckte Produkte: Home &amp; Living, Gaming-Zubehör, Deko &amp; Licht, Fidget &amp; Toys und individuelle 3D-Drucke nach deiner Idee. Jetzt unverbindlich anfragen.">
+<meta name="keywords" content="3D-Druck, 3D-Druck Service, individuelle 3D-Drucke, 3D-Druck Deko, 3D-gedruckte Lampe, Gaming Zubehör, Fidget Toys, 3DLAB">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#050505">
+<script>try{var t=localStorage.getItem("3dlab-theme");if(t==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+<link rel="canonical" href="https://www.deine-domain.de/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="3DLAB – YOUR IDEAS. OUR CREATION.">
+<meta property="og:description" content="Innovative 3D-Druck-Produkte. Individuelle Designs. Grenzenlose Möglichkeiten.">
+<meta property="og:url" content="https://www.deine-domain.de/">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='t' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300F5FF'/%3E%3Cstop offset='1' stop-color='%23245BFF'/%3E%3C/linearGradient%3E%3ClinearGradient id='r' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237A3BFF'/%3E%3Cstop offset='1' stop-color='%23FF35D3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23050505'/%3E%3Cpath d='M8 21 32 34v24L8 45z' fill='%230B2C4A'/%3E%3Cpath d='M56 21 32 34v24l24-13z' fill='url%28%23r%29' opacity='.9'/%3E%3Cpath d='M32 8 56 21 32 34 8 21z' fill='url%28%23t%29'/%3E%3Cpath d='M32 17 40 21 32 25 24 21z' fill='%23FF35D3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "3DLAB",
+  "slogan": "YOUR IDEAS. OUR CREATION.",
+  "description": "Innovative 3D-Druck-Produkte, individuelle Designs und 3D-Druck nach Kundenwunsch.",
+  "url": "https://www.deine-domain.de/",
+  "email": "info@deine-domain.de",
+  "areaServed": "DE",
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Individueller 3D-Druck"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "3D-gedruckte Home & Living Produkte"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "3D-gedrucktes Gaming-Zubehör"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#050505;
+  --bg-2:#0B0B0F;
+  --panel:#0E0E14;
+  --line:rgba(255,255,255,.08);
+  --line-2:rgba(255,255,255,.14);
+  --text:#FFFFFF;
+  --muted:rgba(255,255,255,.62);
+  --dim:rgba(255,255,255,.4);
+  --cyan:#00F5FF;
+  --pink:#FF35D3;
+  --blue:#245BFF;
+  --grad:linear-gradient(100deg,var(--cyan) 0%,var(--blue) 52%,var(--pink) 100%);
+  --radius:18px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --f-display:"Unbounded",system-ui,sans-serif;
+  --f-body:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,monospace;
+  --nav-h:72px;
+  --accent:#00F5FF;
+  --grad-text:var(--grad);
+  --surface:rgba(255,255,255,.03);
+  --card-bg:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01));
+  --card-shadow:none;
+  --input-bg:rgba(5,5,5,.7);
+  --nav-bg:rgba(5,5,5,.72);
+  --nav-solid:rgba(5,5,5,.96);
+  --media-bg:#08080C;
+  --btn-bg:#FFFFFF;
+  --btn-fg:#050505;
+  --overlay:rgba(8,8,12,.97);
+  --step-bg:rgba(5,5,5,.55);
+  --placeholder:rgba(255,255,255,.28);
+  --stroke-text:rgba(255,255,255,.14);
+  color-scheme:dark;
+}
+[data-theme="light"]{
+  --bg:#F3F4F8;
+  --bg-2:#FFFFFF;
+  --panel:#FFFFFF;
+  --line:rgba(12,16,40,.08);
+  --line-2:rgba(12,16,40,.15);
+  --text:#0A0B14;
+  --muted:rgba(10,11,22,.68);
+  --dim:rgba(10,11,22,.48);
+  --accent:#0093A8;
+  --grad-text:linear-gradient(100deg,#00AFC2 0%,#245BFF 52%,#E01FB6 100%);
+  --surface:rgba(12,16,40,.035);
+  --card-bg:#FFFFFF;
+  --card-shadow:0 18px 40px -26px rgba(20,30,90,.35);
+  --input-bg:#FFFFFF;
+  --nav-bg:rgba(243,244,248,.8);
+  --nav-solid:rgba(243,244,248,.97);
+  --media-bg:#E8EAF1;
+  --btn-bg:#0A0B14;
+  --btn-fg:#FFFFFF;
+  --overlay:rgba(255,255,255,.97);
+  --step-bg:rgba(255,255,255,.75);
+  --placeholder:rgba(10,11,22,.32);
+  --stroke-text:rgba(10,11,22,.12);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav-h);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--f-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg,canvas{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit;color:inherit}
+::selection{background:var(--pink);color:#050505}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+
+/* ---------- Ambient background ---------- */
+body::before{
+  content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(60vw 50vh at 85% -10%,rgba(36,91,255,.16),transparent 60%),
+    radial-gradient(50vw 40vh at -10% 40%,rgba(255,53,211,.07),transparent 60%),
+    var(--bg);
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 70%);
+  -webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 70%);
+}
+
+/* ---------- Typography helpers ---------- */
+.eyebrow{font-family:var(--f-mono);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:1px;background:currentColor;box-shadow:0 0 8px currentColor}
+h1,h2,h3{font-family:var(--f-display);font-weight:700;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.4vw,52px)}
+.grad-text{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:clamp(16px,1.6vw,19px);max-width:60ch}
+.section{padding:clamp(80px,12vw,150px) 0;position:relative}
+.section-head{display:grid;gap:18px;margin-bottom:clamp(40px,6vw,64px)}
+
+/* ---------- Buttons ---------- */
+.btn{
+  --b:var(--cyan);
+  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  height:54px;padding:0 26px;border-radius:999px;border:1px solid transparent;cursor:pointer;
+  font-family:var(--f-body);font-weight:600;font-size:15.5px;letter-spacing:.01em;white-space:nowrap;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease),background-color .35s var(--ease),border-color .35s var(--ease),color .35s;
+}
+.btn svg{width:18px;height:18px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn-primary{background:var(--btn-bg);color:var(--btn-fg);box-shadow:0 0 0 0 rgba(0,245,255,0)}
+.btn-primary::before{content:"";position:absolute;inset:-2px;border-radius:inherit;background:var(--grad);z-index:-1;opacity:0;filter:blur(14px);transition:opacity .4s var(--ease)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-primary:hover::before{opacity:.85}
+.btn-ghost{background:var(--surface);border-color:var(--line-2);color:var(--text);backdrop-filter:blur(8px)}
+.btn-ghost:hover{border-color:var(--cyan);box-shadow:0 0 24px -6px rgba(0,245,255,.6),inset 0 0 18px -10px rgba(0,245,255,.8);transform:translateY(-2px)}
+.btn-sm{height:42px;padding:0 18px;font-size:14px}
+
+/* ---------- Navigation ---------- */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--nav-h);transition:background-color .4s var(--ease),border-color .4s var(--ease),backdrop-filter .4s}
+.nav.scrolled{background:var(--nav-bg);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border-bottom:1px solid var(--line)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:inline-flex;align-items:center;gap:12px;font-family:var(--f-display);font-weight:800;font-size:20px;letter-spacing:.04em}
+.logo svg{width:38px;height:38px;filter:drop-shadow(0 0 10px rgba(36,91,255,.55));transition:transform .6s var(--ease)}
+.logo:hover svg{transform:rotate(-8deg) scale(1.06)}
+.logo span{letter-spacing:.05em}
+.logo b{font-weight:800;background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-links{display:flex;align-items:center;gap:6px;list-style:none;margin:0;padding:0}
+.nav-links a{position:relative;display:block;padding:10px 14px;font-size:14.5px;color:var(--muted);border-radius:999px;transition:color .3s}
+.nav-links a:hover,.nav-links a.active{color:var(--text)}
+.nav-links a::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:1px;background:var(--cyan);box-shadow:0 0 8px var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}
+.nav-cta{display:flex;align-items:center;gap:10px}
+.burger{display:none;width:46px;height:46px;border-radius:12px;border:1px solid var(--line-2);background:var(--surface);cursor:pointer;position:relative}
+.burger span{position:absolute;left:13px;right:13px;height:1.5px;background:var(--text);transition:transform .4s var(--ease),opacity .3s}
+.burger span:nth-child(1){top:17px}.burger span:nth-child(2){top:22.5px}.burger span:nth-child(3){top:28px}
+.nav.open .burger span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+.nav.open .burger span:nth-child(2){opacity:0}
+.nav.open .burger span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;padding:calc(var(--nav-h) + 40px) 0 80px}
+.hero-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,var(--bg));z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2}
+.hero-inner{max-width:720px}
+.hero-logo{display:flex;align-items:center;gap:clamp(14px,2vw,24px);margin:26px 0 30px}
+.hero-logo svg{width:clamp(72px,10vw,124px);height:auto;filter:drop-shadow(0 0 18px rgba(36,91,255,.55)) drop-shadow(0 0 40px rgba(255,53,211,.25))}
+.mark-anim .lm-l{stroke-dasharray:24;stroke-dashoffset:24;animation:lmDraw .5s var(--ease) forwards}
+.mark-anim .l4{animation-delay:.35s}.mark-anim .l3{animation-delay:.5s}.mark-anim .l2{animation-delay:.65s}.mark-anim .l1{animation-delay:.8s}
+.mark-anim .lm-top{opacity:0;transform:translateY(-10px);animation:lmTop .7s var(--ease) 1s forwards}
+.mark-anim .lm-edge{stroke-dasharray:100;stroke-dashoffset:100;animation:lmDraw 1.4s var(--ease) .1s forwards}
+.mark-anim .lm-core{transform-origin:32px 21px;animation:lmCore 2.8s ease-in-out 1.8s infinite}
+@keyframes lmDraw{to{stroke-dashoffset:0}}
+@keyframes lmTop{to{opacity:1;transform:none}}
+@keyframes lmCore{0%,100%{opacity:1}50%{opacity:.35}}
+.hero-logo .word{font-family:var(--f-display);font-weight:800;font-size:clamp(64px,13vw,150px);line-height:.86;letter-spacing:-.02em}
+.hero-logo .word b{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 28px rgba(36,91,255,.45))}
+.hero h1{font-size:clamp(22px,3.2vw,38px);font-weight:700;letter-spacing:.02em;margin-bottom:18px}
+.hero h1 .accent{color:var(--accent);text-shadow:0 0 18px rgba(0,245,255,.55)}
+.hero .lead{margin:0 0 38px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.hero-meta{position:absolute;z-index:2;right:max(24px,calc((100% - 1200px)/2));bottom:46px;font-family:var(--f-mono);font-size:12px;color:var(--dim);text-align:right;line-height:1.9;letter-spacing:.06em}
+.hero-meta .live{color:var(--accent)}
+.hero-meta .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--pink);box-shadow:0 0 10px var(--pink);margin-right:8px;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.scroll-cue{position:absolute;z-index:2;left:50%;bottom:28px;transform:translateX(-50%);width:24px;height:38px;border:1px solid var(--line-2);border-radius:14px}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:2px;height:8px;margin-left:-1px;background:var(--cyan);border-radius:2px;box-shadow:0 0 8px var(--cyan);animation:cue 2s var(--ease) infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* ---------- Marquee ---------- */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:20px 0;background:var(--surface)}
+.marquee-track{display:flex;gap:56px;width:max-content;animation:marquee 38s linear infinite;font-family:var(--f-display);font-weight:500;font-size:clamp(16px,2vw,22px);letter-spacing:.06em;color:var(--dim)}
+.marquee-track span{display:inline-flex;align-items:center;gap:56px}
+.marquee-track span::after{content:"";width:8px;height:8px;transform:rotate(45deg);border:1px solid var(--pink);box-shadow:0 0 8px var(--pink)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---------- Products ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+
+/* ---------- Product folders ---------- */
+.folders{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:14px;margin-bottom:26px;padding-top:26px}
+.folder{--fc:var(--cyan);--fa:rgba(0,245,255,.35);position:relative;height:148px;padding:0;border:0;background:none;cursor:pointer;color:var(--text);text-align:left;perspective:700px;-webkit-tap-highlight-color:transparent}
+.folder-back{position:absolute;inset:14px 0 0 0;border-radius:4px 14px 14px 14px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line-2);transition:border-color .4s,box-shadow .4s}
+.folder-back::before{content:"";position:absolute;left:-1px;top:-15px;width:46%;height:15px;border-radius:10px 10px 0 0;background:inherit;border:1px solid var(--line-2);border-bottom:0;box-shadow:inset 0 2px 0 var(--fc)}
+.folder-sheet{position:absolute;left:12%;right:12%;top:20px;height:92px;border-radius:8px;overflow:hidden;background:var(--media-bg);border:1px solid var(--line-2);box-shadow:0 6px 16px -8px rgba(0,0,0,.6);transition:transform .6s var(--ease)}
+.folder-sheet img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.folder-sheet.s2{left:20%;right:4%;transform:rotate(5deg)}
+.folder-sheet.s1{transform:rotate(-4deg)}
+.folder-sheet.blank{display:grid;place-items:center;color:var(--dim);background:repeating-linear-gradient(0deg,var(--surface) 0 1px,transparent 1px 7px),var(--media-bg)}
+.folder-sheet.blank svg{width:34px;height:34px;opacity:.6}
+.folder-front{position:absolute;left:0;right:0;bottom:0;height:96px;border-radius:12px;padding:14px 14px 12px;display:flex;flex-direction:column;justify-content:space-between;
+  background:linear-gradient(165deg,rgba(28,32,48,.92),rgba(12,13,20,.96));border:1px solid var(--line-2);border-top:1px solid var(--fa);
+  box-shadow:0 -1px 0 var(--fa),0 14px 30px -18px rgba(0,0,0,.8);transform-origin:50% 100%;transition:transform .6s var(--ease),box-shadow .5s,border-color .5s;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.folder-front::after{content:"";position:absolute;left:14px;right:14px;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--fc),transparent);opacity:.8}
+.folder-ico{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;color:var(--fc);background:var(--surface);border:1px solid var(--line)}
+.folder-ico svg{width:17px;height:17px;filter:drop-shadow(0 0 5px var(--fa))}
+.folder-name{font-weight:600;font-size:14.5px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.folder-meta{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
+.folder-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.folder:hover .folder-front,.folder:focus-visible .folder-front{transform:rotateX(-16deg)}
+.folder:hover .folder-sheet.s1,.folder:focus-visible .folder-sheet.s1{transform:translateY(-16px) rotate(-6deg)}
+.folder:hover .folder-sheet.s2,.folder:focus-visible .folder-sheet.s2{transform:translateY(-24px) rotate(7deg)}
+.folder:hover .folder-back{border-color:var(--fa)}
+.folder[aria-pressed="true"] .folder-front{transform:rotateX(-26deg);border-color:var(--fc);box-shadow:0 0 0 1px var(--fc),0 18px 40px -16px var(--fa),0 0 30px -10px var(--fa)}
+.folder[aria-pressed="true"] .folder-back{border-color:var(--fc);box-shadow:0 0 28px -12px var(--fa)}
+.folder[aria-pressed="true"] .folder-sheet.s1{transform:translateY(-26px) rotate(-7deg)}
+.folder[aria-pressed="true"] .folder-sheet.s2{transform:translateY(-34px) rotate(8deg)}
+.folder[aria-pressed="true"] .folder-meta{color:var(--fc)}
+.folder:focus-visible{outline:none}
+.folder:focus-visible .folder-front{outline:2px solid var(--fc);outline-offset:2px}
+.folder-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-family:var(--f-mono);font-size:13px}
+.folder-path .dim{color:var(--dim)}
+.folder-path b{font-weight:500;color:var(--accent)}
+.folder-path b::after{content:"_";margin-left:2px;animation:pulse 1.1s steps(1) infinite}
+.folder-count{color:var(--dim);font-size:12px;letter-spacing:.06em}
+.card.swap{animation:cardIn .7s var(--ease) both}
+@keyframes cardIn{from{opacity:0;transform:translateY(18px) scale(.97);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.empty-folder{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:26px;padding:34px;border-radius:var(--radius);border:1px dashed var(--line-2);background:var(--surface);animation:cardIn .7s var(--ease) both}
+.empty-folder .ico{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;color:var(--pink);border:1px solid rgba(255,53,211,.35);box-shadow:inset 0 0 22px -8px rgba(255,53,211,.7)}
+.empty-folder .ico svg{width:30px;height:30px}
+.empty-folder h3{font-family:var(--f-body);font-size:20px;font-weight:600;margin-bottom:6px}
+.empty-folder p{margin:0;color:var(--muted);font-size:15px;max-width:60ch}
+[data-theme="light"] .folder-front{background:linear-gradient(165deg,#FFFFFF,#F6F7FB);box-shadow:0 -1px 0 var(--fa),0 14px 30px -18px rgba(20,30,90,.35)}
+[data-theme="light"] .folder-back{background:linear-gradient(180deg,#E6E9F2,#DDE1EC)}
+[data-theme="light"] .folder-ico{background:#F3F4F8}
+@media (max-width:1180px){.folders{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:168px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-inline:-24px;padding-inline:24px;scrollbar-width:none}.folders::-webkit-scrollbar{display:none}.folder{scroll-snap-align:start}}
+@media (max-width:640px){.empty-folder{grid-template-columns:1fr;text-align:left;padding:26px}.folder-bar{font-size:12px}}
+.chip{height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--muted);cursor:pointer;font-size:14px;font-weight:500;transition:all .3s var(--ease)}
+.chip:hover{color:var(--text);border-color:var(--dim)}
+.chip[aria-pressed="true"]{color:#050505;background:var(--cyan);border-color:var(--cyan);box-shadow:0 0 22px -4px rgba(0,245,255,.7)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{
+  position:relative;display:flex;flex-direction:column;border-radius:var(--radius);
+  background:var(--card-bg);box-shadow:var(--card-shadow);
+  border:1px solid var(--line);overflow:hidden;isolation:isolate;
+  transition:transform .5s var(--ease),border-color .5s var(--ease),box-shadow .5s var(--ease),opacity .4s;
+}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:var(--grad);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .5s var(--ease);z-index:2;pointer-events:none}
+.card:hover{box-shadow:0 30px 60px -30px rgba(36,91,255,.5),0 0 40px -20px rgba(255,53,211,.4)}
+.card:hover::before{opacity:1}
+.card.hide{display:none}
+.card-media{position:relative;aspect-ratio:5/4;display:grid;place-items:center;overflow:hidden;
+  background:radial-gradient(70% 70% at 50% 60%,rgba(36,91,255,.18),transparent 70%),var(--media-bg);border-bottom:1px solid var(--line)}
+.card-media::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:24px 24px;opacity:.6;mask-image:radial-gradient(circle at 50% 55%,#000,transparent 75%);-webkit-mask-image:radial-gradient(circle at 50% 55%,#000,transparent 75%)}
+.card-media svg{position:relative;width:78%;height:auto;transition:transform .7s var(--ease);filter:drop-shadow(0 18px 24px rgba(0,0,0,.6))}
+.card:hover .card-media svg{transform:translateY(-6px) scale(1.04)}
+.card-media.photo{background:var(--media-bg)}
+.card-media.photo::before{display:none}
+.card-media.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease),filter .9s var(--ease);filter:saturate(.95) brightness(.92)}
+
+/* ===== Hover: 3D tilt + spotlight + layer-print scan ===== */
+.card.ready{transition:transform .7s var(--ease),border-color .5s var(--ease),box-shadow .5s var(--ease);transition-delay:0s}
+.card.ready.tilting{transition:transform .12s linear,border-color .5s var(--ease),box-shadow .5s var(--ease)}
+.card:hover{transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-8px)}
+.card::before{background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),#FFFFFF,transparent 45%),var(--grad)}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;opacity:0;transition:opacity .45s var(--ease);
+  background:radial-gradient(380px circle at var(--mx,50%) var(--my,30%),rgba(0,245,255,.16),rgba(255,53,211,.07) 38%,transparent 62%);mix-blend-mode:screen}
+.card:hover::after{opacity:1}
+.card-media.photo img{transform:translate(calc(var(--px,0) * 1px),calc(var(--py,0) * 1px)) scale(1.001)}
+.card:hover .card-media.photo img{transform:translate(calc(var(--px,0) * 1px),calc(var(--py,0) * 1px)) scale(1.1);filter:saturate(1.08) brightness(1.02)}
+.card-media.photo .tag{z-index:4;top:20px;left:20px}
+.fx-print{position:absolute;inset:0;z-index:2;pointer-events:none;clip-path:inset(0 0 100% 0);
+  background:repeating-linear-gradient(0deg,rgba(0,245,255,.28) 0 1px,transparent 1px 4px),linear-gradient(180deg,rgba(5,5,5,.35),rgba(36,91,255,.35))}
+.fx-scan{position:absolute;left:0;right:0;bottom:0;height:2px;z-index:3;pointer-events:none;opacity:0;
+  background:linear-gradient(90deg,transparent,var(--cyan) 20%,#FFFFFF 50%,var(--pink) 80%,transparent);box-shadow:0 0 18px 2px rgba(0,245,255,.8),0 0 40px 4px rgba(255,53,211,.35)}
+.card:hover .fx-print{animation:printReveal 1.15s var(--ease) both}
+.card:hover .fx-scan{animation:scanUp 1.15s var(--ease) both}
+@keyframes printReveal{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(0 0 100% 0)}}
+@keyframes scanUp{0%{bottom:0;opacity:1}88%{opacity:1}100%{bottom:100%;opacity:0}}
+.hud{position:absolute;z-index:4;width:18px;height:18px;border:2px solid var(--cyan);pointer-events:none;opacity:0;filter:drop-shadow(0 0 6px var(--cyan));transition:opacity .35s var(--ease),transform .5s var(--ease)}
+.hud.tl{top:10px;left:10px;border-right:0;border-bottom:0;transform:translate(-8px,-8px)}
+.hud.tr{top:10px;right:10px;border-left:0;border-bottom:0;transform:translate(8px,-8px)}
+.hud.bl{bottom:10px;left:10px;border-right:0;border-top:0;transform:translate(-8px,8px);border-color:var(--pink);filter:drop-shadow(0 0 6px var(--pink))}
+.hud.br{bottom:10px;right:10px;border-left:0;border-top:0;transform:translate(8px,8px);border-color:var(--pink);filter:drop-shadow(0 0 6px var(--pink))}
+.card:hover .hud{opacity:1;transform:none}
+.fx-status{position:absolute;z-index:4;right:20px;bottom:18px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.14em;color:var(--cyan);padding:5px 9px;border-radius:6px;background:rgba(5,5,5,.72);border:1px solid rgba(0,245,255,.35);backdrop-filter:blur(6px);opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s var(--ease);pointer-events:none}
+.fx-status::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan);margin-right:7px;vertical-align:1px}
+.card:hover .fx-status{opacity:1;transform:none;transition-delay:1s}
+.card .price{transition:color .4s}
+.card:hover .price{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card:hover .card-foot .btn-ghost{border-color:var(--cyan);box-shadow:0 0 24px -6px rgba(0,245,255,.6),inset 0 0 18px -10px rgba(0,245,255,.8)}
+.card:hover .card-body h3{text-shadow:0 0 18px rgba(0,245,255,.35)}
+.card-media .spin{animation:spin 9s linear infinite}
+.card:hover .card-media .spin{animation-duration:1.4s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tag{position:absolute;top:14px;left:14px;z-index:1;font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:rgba(5,5,5,.7);border:1px solid rgba(255,255,255,.16);color:rgba(255,255,255,.78);backdrop-filter:blur(6px)}
+.card-body{display:flex;flex-direction:column;gap:10px;padding:22px 22px 24px;flex:1}
+.card-body h3{font-size:18px;font-weight:600;letter-spacing:0}
+.card-body p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;padding-top:16px;border-top:1px dashed var(--line-2)}
+.price{font-family:var(--f-display);font-weight:600;font-size:19px}
+.price small{display:block;font-family:var(--f-mono);font-weight:400;font-size:11px;color:var(--dim);letter-spacing:.08em;margin-bottom:2px}
+.note{margin-top:22px;font-size:13.5px;color:var(--dim)}
+
+/* ---------- Custom prints ---------- */
+.custom{overflow:hidden}
+.custom-panel{position:relative;border-radius:28px;border:1px solid var(--line-2);padding:clamp(32px,6vw,72px);
+  background:radial-gradient(80% 120% at 100% 0%,rgba(255,53,211,.14),transparent 60%),radial-gradient(80% 120% at 0% 100%,rgba(0,245,255,.12),transparent 60%),var(--bg-2);overflow:hidden}
+.custom-panel::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,var(--surface) 0 1px,transparent 1px 6px);pointer-events:none}
+.custom-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(36px,6vw,80px);align-items:center}
+.custom h2{font-size:clamp(34px,5.4vw,68px);line-height:1}
+.custom .lead{margin:24px 0 32px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:18px;align-items:start;padding:20px;border-radius:16px;border:1px solid var(--line);background:var(--step-bg);backdrop-filter:blur(6px);transition:border-color .4s,transform .4s var(--ease)}
+.steps li:hover{border-color:rgba(0,245,255,.4);transform:translateX(4px)}
+.steps li::before{content:"0" counter(s);font-family:var(--f-mono);font-size:13px;color:var(--cyan);width:52px;height:52px;display:grid;place-items:center;border-radius:12px;border:1px solid rgba(0,245,255,.35);box-shadow:inset 0 0 16px -6px rgba(0,245,255,.7)}
+.steps h3{font-family:var(--f-body);font-size:16.5px;font-weight:600;margin-bottom:4px}
+.steps p{margin:0;font-size:14.5px;color:var(--muted)}
+.materials{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.materials span{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;padding:7px 12px;border-radius:8px;border:1px solid var(--line-2);color:var(--muted)}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.feature{position:relative;padding:30px 26px 32px;border-radius:var(--radius);border:1px solid var(--line);background:linear-gradient(180deg,var(--surface),transparent);overflow:hidden;transition:border-color .5s,transform .5s var(--ease)}
+.feature:hover{transform:translateY(-4px);border-color:var(--line-2)}
+.feature::after{content:"";position:absolute;width:160px;height:160px;right:-60px;top:-60px;border-radius:50%;background:var(--glow,var(--cyan));opacity:.0;filter:blur(50px);transition:opacity .6s}
+.feature:hover::after{opacity:.35}
+.feature .ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;border:1px solid var(--line-2);margin-bottom:26px;color:var(--glow,var(--cyan))}
+.feature .ico svg{width:26px;height:26px;filter:drop-shadow(0 0 6px currentColor)}
+.feature h3{font-family:var(--f-body);font-size:18px;font-weight:600;margin-bottom:10px}
+.feature p{margin:0;font-size:15px;color:var(--muted)}
+.about-top{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:end;margin-bottom:clamp(40px,6vw,64px)}
+.specs{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:var(--radius);margin-top:22px;overflow:hidden}
+.spec{padding:24px 26px;border-right:1px solid var(--line)}
+.spec:last-child{border-right:0}
+.spec strong{display:block;font-family:var(--f-display);font-weight:600;font-size:clamp(20px,2.4vw,28px);margin-bottom:4px}
+.spec span{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
+
+/* ---------- Contact ---------- */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,80px);align-items:start}
+.contact-info{display:grid;gap:16px;margin-top:34px}
+.info-row{display:flex;align-items:center;gap:16px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;transition:border-color .3s}
+.info-row:hover{border-color:rgba(0,245,255,.4)}
+.info-row .ico{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(0,245,255,.08);color:var(--cyan)}
+.info-row .ico svg{width:20px;height:20px}
+.info-row small{display:block;font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.info-row a,.info-row span.val{font-weight:500}
+.form{position:relative;padding:clamp(24px,4vw,40px);border-radius:24px;border:1px solid var(--line-2);background:var(--card-bg);box-shadow:var(--card-shadow);display:grid;gap:18px}
+.field{display:grid;gap:8px}
+.field label{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.field input,.field textarea{width:100%;background:var(--input-bg);border:1px solid var(--line-2);border-radius:12px;padding:15px 16px;font-size:16px;transition:border-color .3s,box-shadow .3s}
+.field textarea{min-height:150px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:var(--placeholder)}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(0,245,255,.12),0 0 24px -8px rgba(0,245,255,.7)}
+.field.invalid input,.field.invalid textarea{border-color:var(--pink);box-shadow:0 0 0 3px rgba(255,53,211,.12)}
+.err{font-size:13px;color:var(--pink);min-height:0;display:none}
+.field.invalid .err,.check.invalid .err{display:block}
+.row-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.check{display:grid;gap:6px}
+.check label{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--muted);cursor:pointer}
+.check input{appearance:none;flex:none;width:20px;height:20px;margin-top:2px;border-radius:6px;border:1px solid var(--line-2);background:var(--input-bg);display:grid;place-items:center;cursor:pointer;transition:all .25s}
+.check input:checked{background:var(--cyan);border-color:var(--cyan);box-shadow:0 0 14px -2px rgba(0,245,255,.7)}
+.check input:checked::after{content:"";width:5px;height:10px;border:solid #050505;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.check a{color:var(--text);text-decoration:underline;text-decoration-color:var(--cyan);text-underline-offset:3px}
+.form .btn{width:100%}
+.form-success{position:absolute;inset:0;border-radius:inherit;background:var(--overlay);display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px;gap:16px}
+.form.sent .form-success{display:flex;animation:fadeUp .6s var(--ease)}
+.form-success .ok{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--cyan);color:var(--cyan);box-shadow:0 0 30px -6px var(--cyan),inset 0 0 20px -8px var(--cyan)}
+.form-success h3{font-size:22px}
+.form-success p{margin:0;color:var(--muted);max-width:40ch}
+.form-success .btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+/* ---------- Footer ---------- */
+.footer{border-top:1px solid var(--line);padding:56px 0 34px;margin-top:40px}
+.footer-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px}
+.footer-links{display:flex;flex-wrap:wrap;gap:6px 26px;list-style:none;margin:0;padding:0}
+.footer-links a,.footer-links button{background:none;border:0;padding:6px 0;cursor:pointer;color:var(--muted);font-size:15px;transition:color .3s}
+.footer-links a:hover,.footer-links button:hover{color:var(--cyan)}
+.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line);font-family:var(--f-mono);font-size:12px;color:var(--dim);letter-spacing:.05em}
+.footer-slogan{font-family:var(--f-display);font-weight:800;font-size:clamp(34px,8.5vw,120px);line-height:.9;letter-spacing:-.02em;margin-top:56px;color:transparent;-webkit-text-stroke:1px var(--stroke-text);user-select:none}
+
+/* ---------- Modal ---------- */
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.72);backdrop-filter:blur(8px)}
+.modal.open{display:flex;animation:fadeUp .35s var(--ease)}
+.modal-box{width:min(680px,100%);max-height:84vh;overflow:auto;background:var(--panel);border:1px solid var(--line-2);border-radius:22px;padding:clamp(24px,4vw,40px);position:relative}
+.modal-box h2{font-size:26px;margin-bottom:18px}
+.modal-box h3{font-family:var(--f-body);font-size:16px;margin:22px 0 6px}
+.modal-box p{margin:0 0 8px;color:var(--muted);font-size:15px}
+.modal-close{position:absolute;top:16px;right:16px;width:40px;height:40px;border-radius:12px;border:1px solid var(--line-2);background:transparent;cursor:pointer;font-size:20px;line-height:1}
+.modal-close:hover{border-color:var(--pink);color:var(--pink)}
+.placeholder{display:inline-block;padding:1px 6px;border-radius:5px;background:rgba(255,53,211,.12);color:var(--pink);font-family:var(--f-mono);font-size:.88em}
+
+/* ---------- Smooth scroll (Lenis) ---------- */
+html.lenis,html.lenis body{height:auto}
+.lenis{scroll-behavior:auto!important}
+.lenis [data-lenis-prevent]{overscroll-behavior:contain}
+.lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(40px) scale(.985);filter:blur(8px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease),filter 1.2s var(--ease)}
+.reveal.in{opacity:1;transform:none;filter:none}
+.hero-inner{will-change:transform,opacity}
+.reveal[data-d="1"]{transition-delay:.1s}.reveal[data-d="2"]{transition-delay:.2s}.reveal[data-d="3"]{transition-delay:.3s}.reveal[data-d="4"]{transition-delay:.4s}
+
+/* ---------- Shop ---------- */
+[hidden]{display:none!important}
+.cart[data-step="3"] .cart-sum,.cart[data-step="3"] .cart-tax{display:none}
+.cart[data-step="3"] .cart-foot{padding-top:12px}
+.card-foot .add-cart svg{width:16px;height:16px}
+.card-foot .add-cart:hover svg{transform:none}
+.ask-link{display:inline-block;margin-top:10px;font-size:13px;color:var(--dim);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px}
+.ask-link:hover{color:var(--accent)}
+.opt{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:4px}
+.opt-label{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-right:4px}
+.opt-btn{min-width:38px;height:32px;padding:0 9px;border-radius:8px;border:1px solid var(--line-2);background:var(--surface);color:var(--muted);font-size:13px;font-weight:600;cursor:pointer;transition:all .25s}
+.opt-btn:hover{color:var(--text);border-color:var(--dim)}
+.opt-btn[aria-checked="true"]{color:var(--btn-fg);background:var(--btn-bg);border-color:var(--btn-bg)}
+.cart-toggle{position:relative;width:46px;height:46px;border-radius:999px;border:1px solid var(--line-2);background:var(--surface);cursor:pointer;display:grid;place-items:center;color:var(--text);transition:border-color .4s,box-shadow .4s,transform .4s var(--ease)}
+.cart-toggle svg{width:20px;height:20px}
+.cart-toggle:hover{border-color:var(--accent);box-shadow:0 0 22px -6px var(--accent)}
+.cart-toggle.bump{animation:bump .5s var(--ease)}
+@keyframes bump{30%{transform:scale(1.18)}60%{transform:scale(.94)}}
+.cart-badge{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--pink);color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center;box-shadow:0 0 12px rgba(255,53,211,.7)}
+.cart-scrim{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.55);backdrop-filter:blur(4px);opacity:0;transition:opacity .4s}
+.cart-scrim.show{opacity:1}
+.cart{position:fixed;top:0;right:0;bottom:0;z-index:95;width:min(460px,100%);display:flex;flex-direction:column;background:var(--panel);border-left:1px solid var(--line-2);box-shadow:-30px 0 80px -30px rgba(0,0,0,.7);transform:translateX(104%);transition:transform .6s var(--ease)}
+.cart.open{transform:none}
+.cart::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:linear-gradient(var(--cyan),var(--blue),var(--pink));opacity:.7}
+.cart-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:26px 26px 10px}
+.cart-head h2{font-size:24px;margin-top:8px}
+.cart-head .modal-close{position:static}
+.cart-steps{display:flex;gap:6px;list-style:none;margin:6px 26px 14px;padding:0}
+.cart-steps li{flex:1;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);padding-top:8px;border-top:2px solid var(--line-2);transition:color .3s,border-color .3s}
+.cart-steps li.on{color:var(--accent);border-color:var(--accent)}
+.cart-step{display:none;flex:1;overflow-y:auto;padding:6px 26px 18px;gap:16px;flex-direction:column}
+.cart[data-step="1"] [data-step="1"],.cart[data-step="2"] [data-step="2"],.cart[data-step="3"] [data-step="3"],.cart[data-step="4"] [data-step="4"]{display:flex;animation:fadeUp .45s var(--ease)}
+.cart[data-step="4"] .cart-foot,.cart[data-step="4"] .cart-steps{display:none}
+.cart-items{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cart-item{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.cart-item img{width:72px;height:72px;border-radius:10px;object-fit:cover;background:var(--media-bg)}
+.cart-item h4{margin:0 0 2px;font-size:14.5px;font-weight:600;line-height:1.3}
+.cart-item .var{font-family:var(--f-mono);font-size:11px;color:var(--dim);letter-spacing:.06em}
+.cart-item .ip{font-weight:600;font-size:14px;margin-top:6px}
+.qty{display:flex;align-items:center;border:1px solid var(--line-2);border-radius:999px;overflow:hidden}
+.qty button{width:30px;height:30px;border:0;background:none;color:var(--text);cursor:pointer;font-size:16px}
+.qty button:hover{background:var(--surface);color:var(--accent)}
+.qty span{min-width:22px;text-align:center;font-size:14px;font-weight:600}
+.cart-empty{display:grid;justify-items:center;gap:14px;text-align:center;padding:50px 10px;color:var(--muted)}
+.cart-empty svg{width:46px;height:46px;opacity:.5}
+.cart-empty p{margin:0}
+.cart-foot{padding:16px 26px 24px;border-top:1px solid var(--line);display:grid;gap:8px;background:var(--panel)}
+.cart-sum{display:flex;justify-content:space-between;font-size:14.5px;color:var(--muted)}
+.cart-sum.total{font-size:18px;font-weight:700;color:var(--text);padding-top:6px;border-top:1px dashed var(--line-2);margin-top:4px}
+.cart-tax{margin:0;font-size:12px;color:var(--dim)}
+.cart-actions{display:flex;gap:10px;margin-top:8px}
+.cart-actions #cartNext{flex:1}
+.cart-actions .btn:disabled{opacity:.4;pointer-events:none}
+.cart select{width:100%;background:var(--input-bg);border:1px solid var(--line-2);border-radius:12px;padding:15px 16px;font-size:16px;color:var(--text)}
+.row-zip{grid-template-columns:.8fr 1.2fr}
+.co-summary{display:grid;gap:6px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);font-size:14px;color:var(--muted)}
+.co-summary b{color:var(--text);font-weight:600}
+.co-summary .ln{display:flex;justify-content:space-between;gap:10px}
+.pay-legal{margin:0;font-size:13px;color:var(--dim)}
+.paypal-slot{min-height:10px}
+.paypal-slot.locked{opacity:.35;pointer-events:none;filter:grayscale(1)}
+.paypal-fallback{display:grid;gap:12px;font-size:14px;color:var(--muted)}
+.btn-paypal{background:#FFC439;color:#111;border-color:#FFC439;font-weight:700;width:100%}
+.btn-paypal:hover{transform:translateY(-2px);box-shadow:0 10px 26px -10px rgba(255,196,57,.7)}
+.btn-paypal b{color:#003087}.btn-paypal i{font-style:normal;color:#0070E0;font-weight:800}
+.setup-note{padding:14px;border-radius:12px;border:1px dashed rgba(255,53,211,.45);background:rgba(255,53,211,.06);font-size:13px;color:var(--muted)}
+.setup-note code{font-family:var(--f-mono);font-size:12px;color:var(--pink)}
+.co-done{display:grid;justify-items:center;text-align:center;gap:14px;padding:60px 6px}
+.co-done .ok{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--accent);color:var(--accent);box-shadow:0 0 30px -6px var(--accent)}
+.co-done h3{font-size:22px}
+.co-done p{margin:0;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:28px;z-index:120;transform:translate(-50%,30px);opacity:0;pointer-events:none;padding:12px 18px;border-radius:999px;background:var(--btn-bg);color:var(--btn-fg);font-size:14px;font-weight:600;box-shadow:0 14px 40px -12px rgba(0,0,0,.6);transition:all .45s var(--ease)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:640px){.cart-head,.cart-step,.cart-foot{padding-left:18px;padding-right:18px}.cart-steps{margin-inline:18px}}
+
+/* ---------- Theme toggle ---------- */
+.theme-toggle{position:relative;width:46px;height:46px;border-radius:999px;border:1px solid var(--line-2);background:var(--surface);cursor:pointer;display:grid;place-items:center;overflow:hidden;transition:border-color .4s,box-shadow .4s,transform .4s var(--ease)}
+.theme-toggle:hover{border-color:var(--accent);box-shadow:0 0 22px -6px var(--accent);transform:rotate(-12deg)}
+.theme-toggle svg{position:absolute;width:20px;height:20px;transition:transform .7s var(--ease),opacity .5s var(--ease)}
+.theme-toggle .sun{color:#FFB020;filter:drop-shadow(0 0 6px rgba(255,176,32,.6))}
+.theme-toggle .moon{color:var(--cyan);filter:drop-shadow(0 0 6px rgba(0,245,255,.6))}
+:root:not([data-theme="light"]) .theme-toggle .sun{opacity:0;transform:rotate(-90deg) scale(.4) translateY(14px)}
+[data-theme="light"] .theme-toggle .moon{opacity:0;transform:rotate(90deg) scale(.4) translateY(-14px)}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){z-index:9999}
+html.theme-fade *,html.theme-fade *::before,html.theme-fade *::after{transition:background-color .6s ease,color .6s ease,border-color .6s ease,box-shadow .6s ease!important}
+
+/* ---------- Light mode refinements ---------- */
+[data-theme="light"] body::before{background:radial-gradient(60vw 50vh at 85% -10%,rgba(36,91,255,.10),transparent 60%),radial-gradient(50vw 40vh at -10% 40%,rgba(255,53,211,.06),transparent 60%),var(--bg)}
+[data-theme="light"] body::after{opacity:.8}
+[data-theme="light"] .hero h1 .accent{text-shadow:none}
+[data-theme="light"] .hero-logo .word b{filter:drop-shadow(0 6px 18px rgba(36,91,255,.25))}
+[data-theme="light"] .hero::after{background:linear-gradient(transparent,var(--bg))}
+[data-theme="light"] .custom-panel{background:radial-gradient(80% 120% at 100% 0%,rgba(255,53,211,.10),transparent 60%),radial-gradient(80% 120% at 0% 100%,rgba(0,245,255,.12),transparent 60%),#FFFFFF;box-shadow:var(--card-shadow)}
+[data-theme="light"] .card::after{mix-blend-mode:normal;background:radial-gradient(380px circle at var(--mx,50%) var(--my,30%),rgba(0,200,230,.10),rgba(255,53,211,.05) 38%,transparent 62%)}
+[data-theme="light"] .card:hover{box-shadow:0 30px 60px -28px rgba(36,91,255,.45),0 0 40px -22px rgba(255,53,211,.35)}
+[data-theme="light"] .card:hover .card-body h3{text-shadow:none}
+[data-theme="light"] .feature,[data-theme="light"] .info-row,[data-theme="light"] .specs{background:#FFFFFF;box-shadow:var(--card-shadow)}
+[data-theme="light"] .feature .ico,[data-theme="light"] .feature .ico svg{filter:none}
+[data-theme="light"] .info-row .ico{background:rgba(0,147,168,.1);color:var(--accent)}
+[data-theme="light"] .steps li::before{color:var(--accent);border-color:rgba(0,147,168,.4);box-shadow:none}
+[data-theme="light"] .materials span{background:#FFFFFF}
+[data-theme="light"] .chip{background:#FFFFFF}
+[data-theme="light"] .chip[aria-pressed="true"]{color:#FFFFFF;background:var(--text);border-color:var(--text);box-shadow:0 8px 20px -10px rgba(10,11,20,.5)}
+[data-theme="light"] .nav-links a::after{background:var(--accent);box-shadow:none}
+[data-theme="light"] .hero-meta{color:var(--dim)}
+[data-theme="light"] .scroll-cue::after{background:var(--accent)}
+[data-theme="light"] .btn-primary:hover::before{opacity:.55}
+[data-theme="light"] .check input:checked{background:var(--accent);border-color:var(--accent)}
+[data-theme="light"] .check input:checked::after{border-color:#FFFFFF}
+[data-theme="light"] .form-success .ok{color:var(--accent);border-color:var(--accent);box-shadow:none}
+[data-theme="light"] .logo svg{filter:drop-shadow(0 4px 10px rgba(36,91,255,.3))}
+[data-theme="light"] .hero-logo svg{filter:drop-shadow(0 10px 24px rgba(36,91,255,.35))}
+[data-theme="light"] .field input:focus,[data-theme="light"] .field textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(0,147,168,.14)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:repeat(2,1fr)}
+  .custom-grid,.contact-grid,.about-top{grid-template-columns:1fr}
+  .hero-meta{display:none}
+  .hero-canvas{opacity:.45}
+}
+@media (max-width:860px){
+  .nav-links{position:fixed;inset:var(--nav-h) 0 auto 0;flex-direction:column;align-items:stretch;gap:0;padding:12px 24px 28px;background:var(--nav-solid);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);transform:translateY(-12px);opacity:0;pointer-events:none;transition:all .4s var(--ease)}
+  .nav.open .nav-links{transform:none;opacity:1;pointer-events:auto}
+  .nav-links a{font-size:18px;padding:16px 4px;border-bottom:1px solid var(--line);border-radius:0}
+  .nav-links a::after{display:none}
+  .nav.open{background:var(--nav-solid)}
+  .burger{display:block}
+  .nav-cta .btn{display:none}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{width:min(1200px,100% - 36px)}
+  .grid,.about-grid{grid-template-columns:1fr}
+  .row-2{grid-template-columns:1fr}
+  .specs{grid-template-columns:1fr}
+  .spec{border-right:0;border-bottom:1px solid var(--line)}
+  .spec:last-child{border-bottom:0}
+  .hero-actions .btn{flex:1 1 100%}
+  .hero{align-items:flex-end;padding-bottom:110px}
+  .steps li{grid-template-columns:44px 1fr;padding:16px}
+  .steps li::before{width:44px;height:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none;filter:none}
+  .mark-anim .lm-l,.mark-anim .lm-edge{stroke-dashoffset:0}
+  .mark-anim .lm-top{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Shared SVG definitions (gradients + FDM layer pattern for product renders) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00F5FF"/><stop offset=".55" stop-color="#245BFF"/><stop offset="1" stop-color="#FF35D3"/>
+    </linearGradient>
+    <linearGradient id="gFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A2340"/><stop offset="1" stop-color="#0A0B12"/>
+    </linearGradient>
+    <linearGradient id="gPinkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A1236"/><stop offset="1" stop-color="#120611"/>
+    </linearGradient>
+    <pattern id="layers" width="6" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="3.5" x2="6" y2="3.5" stroke="#00F5FF" stroke-opacity=".22" stroke-width=".7"/>
+    </pattern>
+    <pattern id="layersPink" width="6" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="3.5" x2="6" y2="3.5" stroke="#FF35D3" stroke-opacity=".3" stroke-width=".7"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="lmTop" gradientUnits="userSpaceOnUse" x1="8" y1="6" x2="56" y2="32"><stop offset="0" stop-color="#00F5FF"/><stop offset="1" stop-color="#245BFF"/></linearGradient>
+    <linearGradient id="lmL" gradientUnits="userSpaceOnUse" x1="8" y1="19" x2="32" y2="58"><stop offset="0" stop-color="#00F5FF"/><stop offset="1" stop-color="#245BFF"/></linearGradient>
+    <linearGradient id="lmR" gradientUnits="userSpaceOnUse" x1="32" y1="32" x2="56" y2="45"><stop offset="0" stop-color="#7A3BFF"/><stop offset="1" stop-color="#FF35D3"/></linearGradient>
+    <linearGradient id="lmEdge" gradientUnits="userSpaceOnUse" x1="8" y1="6" x2="56" y2="58"><stop offset="0" stop-color="#00F5FF"/><stop offset=".5" stop-color="#245BFF"/><stop offset="1" stop-color="#FF35D3"/></linearGradient>
+    <linearGradient id="lmSheen" gradientUnits="userSpaceOnUse" x1="32" y1="8" x2="32" y2="30"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <symbol id="logoMark" viewBox="0 0 64 64">
+      <path d="M8 21 32 34v24L8 45z" fill="#00F5FF" fill-opacity=".07"/>
+      <path d="M56 21 32 34v24l24-13z" fill="#FF35D3" fill-opacity=".08"/>
+      <g stroke="url(#lmL)" stroke-width="2" stroke-linecap="round" fill="none">
+        <path class="lm-l l4" d="M9.5 40.5 30.5 52"/><path class="lm-l l3" d="M9.5 35.5 30.5 47"/><path class="lm-l l2" d="M9.5 30.5 30.5 42"/><path class="lm-l l1" d="M9.5 25.5 30.5 37"/>
+      </g>
+      <g stroke="url(#lmR)" stroke-width="2" stroke-linecap="round" fill="none">
+        <path class="lm-l l4" d="M33.5 52 54.5 40.5"/><path class="lm-l l3" d="M33.5 47 54.5 35.5"/><path class="lm-l l2" d="M33.5 42 54.5 30.5"/><path class="lm-l l1" d="M33.5 37 54.5 25.5"/>
+      </g>
+      <g class="lm-top">
+        <path d="M32 8 56 21 32 34 8 21z" fill="url(#lmTop)"/>
+        <path d="M32 8 56 21 32 34 8 21z" fill="url(#lmSheen)"/>
+        <path d="M32 14.5 44 21 32 27.5 20 21z" fill="#050505" fill-opacity=".9"/>
+        <path class="lm-core" d="M32 18 38 21 32 24 26 21z" fill="#FF35D3"/>
+      </g>
+      <path class="lm-edge" d="M32 8 56 21v24L32 58 8 45V21z" fill="none" stroke="url(#lmEdge)" stroke-width="1.6" stroke-linejoin="round" pathLength="100"/>
+      <path class="lm-edge" d="M8 21 32 34 56 21M32 34v24" fill="none" stroke="#FFFFFF" stroke-opacity=".85" stroke-width="1.4" stroke-linejoin="round" pathLength="100"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#start" class="logo" aria-label="3DLAB Startseite">
+      <svg aria-hidden="true"><use href="#logoMark"/></svg>
+      <span><b>3D</b>LAB</span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#start">Start</a></li>
+        <li><a href="#produkte">Produkte</a></li>
+        <li><a href="#individuell">Individuell</a></li>
+        <li><a href="#ueber-uns">Über uns</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <button class="cart-toggle" id="cartToggle" type="button" aria-label="Warenkorb öffnen" aria-controls="cartDrawer" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg>
+        <span class="cart-badge" id="cartBadge" hidden>0</span>
+      </button>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Zum Tagmodus wechseln">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2 12h2.2M19.8 12H22M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+      </button>
+      <a href="#kontakt" class="btn btn-ghost btn-sm">Jetzt anfragen</a>
+      <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- 1. HERO -->
+  <section class="hero" id="start" aria-labelledby="hero-title">
+    <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="hero-inner">
+        <span class="eyebrow reveal">Additive Manufacturing Studio</span>
+        <div class="hero-logo reveal" data-d="1" aria-hidden="true">
+          <svg class="mark-anim" viewBox="0 0 64 64">
+      <path d="M8 21 32 34v24L8 45z" fill="#00F5FF" fill-opacity=".07"/>
+      <path d="M56 21 32 34v24l24-13z" fill="#FF35D3" fill-opacity=".08"/>
+      <g stroke="url(#lmL)" stroke-width="2" stroke-linecap="round" fill="none">
+        <path class="lm-l l4" d="M9.5 40.5 30.5 52"/><path class="lm-l l3" d="M9.5 35.5 30.5 47"/><path class="lm-l l2" d="M9.5 30.5 30.5 42"/><path class="lm-l l1" d="M9.5 25.5 30.5 37"/>
+      </g>
+      <g stroke="url(#lmR)" stroke-width="2" stroke-linecap="round" fill="none">
+        <path class="lm-l l4" d="M33.5 52 54.5 40.5"/><path class="lm-l l3" d="M33.5 47 54.5 35.5"/><path class="lm-l l2" d="M33.5 42 54.5 30.5"/><path class="lm-l l1" d="M33.5 37 54.5 25.5"/>
+      </g>
+      <g class="lm-top">
+        <path d="M32 8 56 21 32 34 8 21z" fill="url(#lmTop)"/>
+        <path d="M32 8 56 21 32 34 8 21z" fill="url(#lmSheen)"/>
+        <path d="M32 14.5 44 21 32 27.5 20 21z" fill="#050505" fill-opacity=".9"/>
+        <path class="lm-core" d="M32 18 38 21 32 24 26 21z" fill="#FF35D3"/>
+      </g>
+      <path class="lm-edge" d="M32 8 56 21v24L32 58 8 45V21z" fill="none" stroke="url(#lmEdge)" stroke-width="1.6" stroke-linejoin="round" pathLength="100"/>
+      <path class="lm-edge" d="M8 21 32 34 56 21M32 34v24" fill="none" stroke="#FFFFFF" stroke-opacity=".85" stroke-width="1.4" stroke-linejoin="round" pathLength="100"/>
+          </svg>
+          <span class="word"><b>3D</b>LAB</span>
+        </div>
+        <h1 id="hero-title" class="reveal" data-d="2">YOUR IDEAS. <span class="accent">OUR CREATION.</span></h1>
+        <p class="lead reveal" data-d="3">Innovative 3D-Druck-Produkte. Individuelle Designs. Grenzenlose Möglichkeiten.</p>
+        <div class="hero-actions reveal" data-d="4">
+          <a href="#produkte" class="btn btn-primary">Produkte entdecken
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#kontakt" class="btn btn-ghost">Jetzt anfragen</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-meta" aria-hidden="true">
+      <div><span class="dot"></span><span class="live" id="printState">PRINTING</span> · LAYER <span id="layerNo">001</span>/140</div>
+      <div>NOZZLE 0.4 MM · BED 60°C</div>
+    </div>
+    <a href="#produkte" class="scroll-cue" aria-label="Zu den Produkten scrollen"></a>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>FASHION</span><span>HOME &amp; LIVING</span><span>GAMING</span><span>DEKO &amp; LICHT</span><span>FIDGETS</span><span>VASEN</span><span>MÖBEL</span><span>INDIVIDUELLE DRUCKE</span><span>GESCHENKE</span>
+      <span>HOME &amp; LIVING</span><span>GAMING</span><span>DEKO &amp; LICHT</span><span>FIDGETS</span><span>VASEN</span><span>MÖBEL</span><span>INDIVIDUELLE DRUCKE</span><span>GESCHENKE</span>
+    </div>
+  </div>
+
+  <!-- 2. PRODUKTE -->
+  <section class="section" id="produkte" aria-labelledby="produkte-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow reveal">02 — Kollektion</span>
+        <h2 id="produkte-title" class="reveal" data-d="1">Produkte, <span class="grad-text">Schicht für Schicht</span> perfektioniert.</h2>
+        <p class="lead reveal" data-d="2">Designs für Zuhause, Gaming-Setup, Licht und Spielspaß – präzise gedruckt, sorgfältig nachbearbeitet und auf Wunsch individuell angepasst.</p>
+      </div>
+
+      <div class="folders reveal" id="folders" role="group" aria-label="Produktordner"><!-- rendered by script --></div>
+      <div class="folder-bar" aria-live="polite">
+        <span class="folder-path" id="folderPath"><span class="dim">/produkte/</span><b>alle</b></span>
+        <span class="folder-count" id="folderCount"></span>
+      </div>
+
+      <div class="grid" id="productGrid"><!-- rendered by script --></div>
+      <p class="note">Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Alle Preise zzgl. Versand. Bezahlung sicher mit PayPal. Farben und Materialien auf Anfrage wählbar.</p>
+    </div>
+  </section>
+
+  <!-- 3. INDIVIDUELLE 3D-DRUCKE -->
+  <section class="section custom" id="individuell" aria-labelledby="custom-title">
+    <div class="wrap">
+      <div class="custom-panel reveal">
+        <div class="custom-grid">
+          <div>
+            <span class="eyebrow">03 — Custom Print</span>
+            <h2 id="custom-title" style="margin-top:20px">YOUR IDEA.<br><span class="grad-text">WE PRINT IT.</span></h2>
+            <p class="lead">Du hast eine Idee, ein Ersatzteil, eine Skizze oder eine fertige 3D-Datei? Wir verwandeln sie in ein greifbares Produkt – vom Einzelstück bis zur Kleinserie. Schick uns einfach deine Anfrage, wir melden uns mit einer Einschätzung und einem Angebot.</p>
+            <a href="#kontakt" class="btn btn-primary" data-subject="Individueller 3D-Druck">Idee anfragen
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <div class="materials" aria-label="Verfügbare Materialien">
+              <span>PLA</span><span>PETG</span><span>TPU</span><span>ASA</span><span>STL · STEP · OBJ</span>
+            </div>
+          </div>
+          <ol class="steps">
+            <li><div><h3>Idee schicken</h3><p>Beschreibung, Foto, Skizze oder 3D-Datei – alles ist ein guter Startpunkt.</p></div></li>
+            <li><div><h3>Beratung &amp; Modell</h3><p>Wir prüfen Machbarkeit, Material und Maße und erstellen bei Bedarf das 3D-Modell.</p></div></li>
+            <li><div><h3>Präziser Druck</h3><p>Gefertigt mit modernen 3D-Druckern, abgestimmt auf Stabilität und Optik.</p></div></li>
+            <li><div><h3>Finish &amp; Versand</h3><p>Nachbearbeitung, Qualitätscheck und sichere Lieferung zu dir.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ÜBER UNS -->
+  <section class="section" id="ueber-uns" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-top">
+        <div class="section-head" style="margin:0">
+          <span class="eyebrow reveal">04 — Über 3DLAB</span>
+          <h2 id="about-title" class="reveal" data-d="1">Wo Technik auf <span class="grad-text">Kreativität</span> trifft.</h2>
+        </div>
+        <p class="lead reveal" data-d="2" style="margin:0">3DLAB steht für durchdachte Produkte aus dem 3D-Drucker. Wir verbinden moderne Fertigungstechnologie mit einem Gespür für Design – und entwickeln Lösungen, die im Alltag wirklich funktionieren.</p>
+      </div>
+
+      <div class="about-grid">
+        <article class="feature reveal" style="--glow:var(--cyan)">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 8h18M9 8v4h6V8M7 21v-5h10v5"/></svg></div>
+          <h3>Moderne 3D-Druck-Technologie</h3>
+          <p>Aktuelle Drucksysteme und sorgfältig kalibrierte Prozesse für zuverlässige Ergebnisse.</p>
+        </article>
+        <article class="feature reveal" data-d="1" style="--glow:var(--blue)">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4"/></svg></div>
+          <h3>Präzise gefertigt</h3>
+          <p>Saubere Schichten, passgenaue Maße und ein Qualitätscheck für jedes einzelne Teil.</p>
+        </article>
+        <article class="feature reveal" data-d="2" style="--glow:var(--pink)">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div>
+          <h3>Kreativ &amp; praktisch</h3>
+          <p>Designs, die gut aussehen und Freude machen – vom Wohnzimmer bis zum Gaming-Setup.</p>
+        </article>
+        <article class="feature reveal" data-d="3" style="--glow:var(--cyan)">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+          <h3>Leidenschaft für Innovation</h3>
+          <p>Wir lieben Technik, testen neue Materialien und entwickeln unsere Produkte ständig weiter.</p>
+        </article>
+      </div>
+
+      <div class="specs reveal">
+        <div class="spec"><strong>ab 0,1 mm</strong><span>Schichthöhe</span></div>
+        <div class="spec"><strong>4+ Materialien</strong><span>PLA · PETG · TPU · ASA</span></div>
+        <div class="spec"><strong>1 bis 100+</strong><span>Einzelstück bis Kleinserie</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. KONTAKT -->
+  <section class="section" id="kontakt" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="eyebrow reveal">05 — Kontakt</span>
+        <h2 id="contact-title" class="reveal" data-d="1" style="margin-top:18px">Lass uns etwas <span class="grad-text">erschaffen.</span></h2>
+        <p class="lead reveal" data-d="2" style="margin-top:20px">Fragen zu einem Produkt oder eine eigene Idee? Schreib uns – wir antworten in der Regel innerhalb von 24 Stunden.</p>
+        <div class="contact-info reveal" data-d="3">
+          <div class="info-row">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+            <div><small>E-Mail</small><a href="mailto:info@deine-domain.de" id="mailLink">info@deine-domain.de</a></div>
+          </div>
+          <div class="info-row">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div><small>Antwortzeit</small><span class="val">in der Regel innerhalb von 24 h</span></div>
+          </div>
+        </div>
+      </div>
+
+      <form class="form reveal" id="contactForm" novalidate data-d="2" aria-describedby="formHint">
+        <div class="row-2">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Max Mustermann" required>
+            <span class="err">Bitte gib deinen Namen ein.</span>
+          </div>
+          <div class="field">
+            <label for="email">E-Mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="max@beispiel.de" required>
+            <span class="err">Bitte gib eine gültige E-Mail-Adresse ein.</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="subject">Betreff <span style="text-transform:none;letter-spacing:0;color:var(--dim)">(optional)</span></label>
+          <input id="subject" name="subject" type="text" placeholder="z. B. Individueller 3D-Druck">
+        </div>
+        <div class="field">
+          <label for="message">Nachricht</label>
+          <textarea id="message" name="message" placeholder="Beschreibe kurz dein Anliegen oder deine Idee …" required></textarea>
+          <span class="err">Bitte schreib uns eine kurze Nachricht (mind. 10 Zeichen).</span>
+        </div>
+        <div class="check">
+          <label><input type="checkbox" id="privacy" required> <span>Ich habe die <a href="#" data-modal="datenschutz">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Beantwortung meiner Anfrage einverstanden.</span></label>
+          <span class="err">Bitte bestätige die Datenschutzerklärung.</span>
+        </div>
+        <p id="formHint" class="sr-only">Alle Felder außer Betreff sind Pflichtfelder.</p>
+        <button type="submit" class="btn btn-primary">Anfrage senden
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+
+        <div class="form-success" role="status" aria-live="polite">
+          <div class="ok"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5 9-10"/></svg></div>
+          <h3 id="successTitle">Anfrage bereit</h3>
+          <p id="successText">Deine Nachricht ist vorbereitet. Öffne sie in deinem E-Mail-Programm, um sie abzuschicken.</p>
+          <div class="btns">
+            <a class="btn btn-primary btn-sm" id="mailtoBtn" href="#">E-Mail öffnen</a>
+            <button type="button" class="btn btn-ghost btn-sm" id="resetForm">Neue Anfrage</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- 6. FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a href="#start" class="logo" aria-label="3DLAB – nach oben">
+        <svg aria-hidden="true"><use href="#logoMark"/></svg>
+        <span><b>3D</b>LAB</span>
+      </a>
+      <ul class="footer-links">
+        <li><button type="button" data-modal="impressum">Impressum</button></li>
+        <li><button type="button" data-modal="datenschutz">Datenschutz</button></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+    <div class="footer-slogan" aria-hidden="true">YOUR IDEAS.<br>OUR CREATION.</div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> 3DLAB. Alle Rechte vorbehalten.</span>
+      <span>Made layer by layer.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Warenkorb / Checkout -->
+<div class="cart-scrim" id="cartScrim" hidden></div>
+<aside class="cart" id="cartDrawer" aria-label="Warenkorb" aria-hidden="true" data-lenis-prevent>
+  <header class="cart-head">
+    <div><span class="eyebrow" id="cartStepLabel">Warenkorb</span><h2 id="cartTitle">Dein Warenkorb</h2></div>
+    <button class="modal-close" type="button" id="cartClose" aria-label="Warenkorb schließen">×</button>
+  </header>
+  <ol class="cart-steps" aria-hidden="true"><li data-s="1">Warenkorb</li><li data-s="2">Adresse</li><li data-s="3">Bezahlen</li></ol>
+
+  <!-- Schritt 1 -->
+  <section class="cart-step" data-step="1">
+    <ul class="cart-items" id="cartItems"></ul>
+    <div class="cart-empty" id="cartEmpty">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg>
+      <p>Dein Warenkorb ist noch leer.</p>
+      <a href="#produkte" class="btn btn-ghost btn-sm" data-close-cart>Produkte entdecken</a>
+    </div>
+  </section>
+
+  <!-- Schritt 2 -->
+  <form class="cart-step" data-step="2" id="checkoutForm" novalidate>
+    <div class="row-2">
+      <div class="field"><label for="coFirst">Vorname</label><input id="coFirst" autocomplete="given-name" required><span class="err">Bitte Vornamen angeben.</span></div>
+      <div class="field"><label for="coLast">Nachname</label><input id="coLast" autocomplete="family-name" required><span class="err">Bitte Nachnamen angeben.</span></div>
+    </div>
+    <div class="field"><label for="coEmail">E-Mail</label><input id="coEmail" type="email" autocomplete="email" required><span class="err">Bitte gültige E-Mail angeben.</span></div>
+    <div class="field"><label for="coStreet">Straße und Hausnummer</label><input id="coStreet" autocomplete="address-line1" required><span class="err">Bitte Adresse angeben.</span></div>
+    <div class="row-2 row-zip">
+      <div class="field"><label for="coZip">PLZ</label><input id="coZip" autocomplete="postal-code" inputmode="numeric" required><span class="err">Bitte PLZ angeben.</span></div>
+      <div class="field"><label for="coCity">Ort</label><input id="coCity" autocomplete="address-level2" required><span class="err">Bitte Ort angeben.</span></div>
+    </div>
+    <div class="field"><label for="coCountry">Land</label>
+      <select id="coCountry" autocomplete="country"><option value="DE">Deutschland</option><option value="AT">Österreich</option><option value="CH">Schweiz</option></select>
+    </div>
+  </form>
+
+  <!-- Schritt 3 -->
+  <section class="cart-step" data-step="3">
+    <div class="co-summary" id="coSummary"></div>
+    <div class="check" id="termsWrap">
+      <label><input type="checkbox" id="coTerms"> <span>Ich habe die <a href="#" data-modal="agb">AGB</a>, die <a href="#" data-modal="widerruf">Widerrufsbelehrung</a> und die <a href="#" data-modal="datenschutz">Datenschutzerklärung</a> gelesen und akzeptiere sie.</span></label>
+      <span class="err">Bitte bestätigen, um zu bezahlen.</span>
+    </div>
+    <p class="pay-legal">Mit Klick auf den PayPal-Button bestellst du zahlungspflichtig.</p>
+    <div id="paypalButtons" class="paypal-slot"></div>
+    <div id="paypalFallback" class="paypal-fallback" hidden></div>
+  </section>
+
+  <!-- Erfolg -->
+  <section class="cart-step" data-step="4">
+    <div class="co-done">
+      <div class="ok"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5 9-10"/></svg></div>
+      <h3>Danke für deine Bestellung!</h3>
+      <p id="doneText"></p>
+      <button type="button" class="btn btn-ghost btn-sm" data-close-cart>Weiter stöbern</button>
+    </div>
+  </section>
+
+  <footer class="cart-foot" id="cartFoot">
+    <div class="cart-sum"><span>Zwischensumme</span><span id="sumItems">0,00 €</span></div>
+    <div class="cart-sum"><span>Versand</span><span id="sumShip">–</span></div>
+    <div class="cart-sum total"><span>Gesamt</span><span id="sumTotal">0,00 €</span></div>
+    <p class="cart-tax">Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.</p>
+    <div class="cart-actions">
+      <button type="button" class="btn btn-ghost btn-sm" id="cartBack" hidden>Zurück</button>
+      <button type="button" class="btn btn-primary" id="cartNext">Zur Kasse</button>
+    </div>
+  </footer>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Legal modals (Platzhalter – vor Veröffentlichung mit echten Angaben ersetzen) -->
+<div class="modal" id="modal-impressum" role="dialog" aria-modal="true" aria-labelledby="imp-title">
+  <div class="modal-box" data-lenis-prevent>
+    <button class="modal-close" aria-label="Schließen" data-close>×</button>
+    <h2 id="imp-title">Impressum</h2>
+    <p>Angaben gemäß § 5 DDG</p>
+    <h3>Anbieter</h3>
+    <p><span class="placeholder">Vorname Nachname</span><br>3DLAB<br><span class="placeholder">Straße Hausnummer</span><br><span class="placeholder">PLZ Ort</span></p>
+    <h3>Kontakt</h3>
+    <p>E-Mail: <span class="placeholder">info@deine-domain.de</span><br>Telefon: <span class="placeholder">+49 …</span></p>
+    <h3>Umsatzsteuer</h3>
+    <p><span class="placeholder">USt-IdNr. bzw. Hinweis auf Kleinunternehmerregelung (§ 19 UStG)</span></p>
+    <h3>Verantwortlich für den Inhalt</h3>
+    <p><span class="placeholder">Vorname Nachname, Anschrift wie oben</span></p>
+  </div>
+</div>
+<div class="modal" id="modal-agb" role="dialog" aria-modal="true" aria-labelledby="agb-title">
+  <div class="modal-box" data-lenis-prevent>
+    <button class="modal-close" aria-label="Schließen" data-close>×</button>
+    <h2 id="agb-title">AGB</h2>
+    <p>Platzhalter – vor dem Verkauf durch rechtlich geprüfte Allgemeine Geschäftsbedingungen ersetzen.</p>
+    <h3>Vertragspartner</h3><p><span class="placeholder">Vorname Nachname, 3DLAB, Anschrift</span></p>
+    <h3>Vertragsschluss</h3><p><span class="placeholder">Wie der Vertrag zustande kommt (z. B. mit Abschluss der PayPal-Zahlung)</span></p>
+    <h3>Preise und Versand</h3><p>Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. <span class="placeholder">Versandkosten, Lieferzeit</span></p>
+    <h3>Zahlung</h3><p>Die Zahlung erfolgt über PayPal.</p>
+  </div>
+</div>
+<div class="modal" id="modal-widerruf" role="dialog" aria-modal="true" aria-labelledby="wr-title">
+  <div class="modal-box" data-lenis-prevent>
+    <button class="modal-close" aria-label="Schließen" data-close>×</button>
+    <h2 id="wr-title">Widerrufsbelehrung</h2>
+    <p>Platzhalter – hier die gesetzliche Widerrufsbelehrung samt Muster-Widerrufsformular einfügen. Hinweis: Für individuell nach Kundenwunsch gefertigte Drucke kann das Widerrufsrecht ausgeschlossen sein – rechtlich prüfen lassen.</p>
+  </div>
+</div>
+<div class="modal" id="modal-datenschutz" role="dialog" aria-modal="true" aria-labelledby="ds-title">
+  <div class="modal-box" data-lenis-prevent>
+    <button class="modal-close" aria-label="Schließen" data-close>×</button>
+    <h2 id="ds-title">Datenschutzerklärung</h2>
+    <p>Diese Seite ist ein Platzhalter. Bitte vor dem Livegang durch eine vollständige, rechtlich geprüfte Datenschutzerklärung ersetzen.</p>
+    <h3>1. Verantwortliche Stelle</h3>
+    <p><span class="placeholder">Name, Anschrift, E-Mail</span></p>
+    <h3>2. Kontaktformular</h3>
+    <p>Wenn du uns über das Kontaktformular eine Anfrage sendest, verarbeiten wir Name, E-Mail-Adresse und Nachricht ausschließlich zur Bearbeitung deiner Anfrage (Art. 6 Abs. 1 lit. b DSGVO).</p>
+    <h3>3. Hosting &amp; Schriftarten</h3>
+    <p><span class="placeholder">Angaben zum Hosting-Anbieter und zu eingebundenen Schriftarten</span></p>
+    <h3>4. Deine Rechte</h3>
+    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie ein Beschwerderecht bei einer Aufsichtsbehörde.</p>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js" defer></script>
+<script>
+window.addEventListener("DOMContentLoaded", () => {
+  "use strict";
+  let lenis = null;
+
+  /* ================= CONFIG ================= */
+  const CONTACT_EMAIL = "info@deine-domain.de"; // Platzhalter – echte Adresse eintragen
+  /* ---- Shop / PayPal ---- */
+  const PAYPAL_CLIENT_ID = "";   // Live-Client-ID aus developer.paypal.com (App „3DLAB Shop“) – dann erscheinen die echten PayPal-Buttons
+  const PAYPAL_ME = "";          // Alternative ohne Entwicklerkonto: dein PayPal.Me-Name, z. B. "3dlab" (ergibt paypal.me/3dlab)
+  const SHIPPING = 4.90;         // Versandkosten in € (Platzhalter)
+  const FREE_SHIPPING_FROM = 50; // versandkostenfrei ab … € (0 = nie)
+  const FORM_ENDPOINT = "";                      // optional: z. B. Formspree-/Backend-URL für echten Versand
+
+  /* ================= PRODUCT RENDERS (inline SVG) ================= */
+  const S = 'stroke="url(#gStroke)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"';
+  const art = {
+    headset: `<svg viewBox="0 0 200 160" aria-hidden="true">
+      <ellipse cx="100" cy="146" rx="50" ry="7" fill="#245BFF" opacity=".2"/>
+      <ellipse cx="100" cy="138" rx="42" ry="10" fill="url(#gFill)" ${S}/>
+      <path d="M94 136V58h12v78" fill="url(#gFill)" ${S}/>
+      <path d="M94 136V58h12v78" fill="url(#layers)"/>
+      <path d="M70 58c0-22 60-22 60 0" fill="none" ${S}/>
+      <path d="M62 84c-6-48 82-48 76 0" fill="none" stroke="#FFFFFF" stroke-opacity=".85" stroke-width="5" stroke-linecap="round"/>
+      <rect x="50" y="76" width="20" height="34" rx="9" fill="#0A0B12" stroke="#FF35D3" stroke-width="2" filter="url(#glow)"/>
+      <rect x="130" y="76" width="20" height="34" rx="9" fill="#0A0B12" stroke="#FF35D3" stroke-width="2" filter="url(#glow)"/></svg>`,
+    controller: `<svg viewBox="0 0 200 160" aria-hidden="true">
+      <ellipse cx="100" cy="146" rx="66" ry="6" fill="#245BFF" opacity=".18"/>
+      <path d="M44 132h112v8H44z" fill="url(#gFill)" ${S}/>
+      <path d="M58 132V92h14v40M128 132V92h14v40" fill="url(#gFill)" ${S}/>
+      <path d="M58 132V92h14v40M128 132V92h14v40" fill="url(#layers)"/>
+      <path d="M56 96h88" ${S} filter="url(#glow)"/>
+      <path d="M64 46c-18 0-28 18-28 38 0 12 6 18 14 18 10 0 14-14 24-14h52c10 0 14 14 24 14 8 0 14-6 14-18 0-20-10-38-28-38z" fill="#0A0B12" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M66 62v16M58 70h16" stroke="#00F5FF" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="134" cy="64" r="4" fill="#FF35D3"/><circle cx="144" cy="72" r="4" fill="#245BFF"/><circle cx="124" cy="72" r="4" fill="#00F5FF"/><circle cx="134" cy="80" r="4" fill="#FFFFFF" opacity=".7"/></svg>`,
+    pot: `<svg viewBox="0 0 200 160" aria-hidden="true">
+      <ellipse cx="100" cy="148" rx="46" ry="6" fill="#245BFF" opacity=".2"/>
+      <path d="M62 30c-6 22 18 28 30 46M106 76c6-26 22-40 46-46M100 80c-4-26-2-46 8-62" fill="none" stroke="#00F5FF" stroke-width="2" opacity=".85"/>
+      <path d="M140 34c-10 0-22 8-26 18 10 2 22-4 26-18zM66 40c4 10 14 16 24 14-2-10-14-16-24-14zM108 18c-8 6-10 18-4 26 8-6 10-18 4-26z" fill="#00F5FF" opacity=".55"/>
+      <path d="M60 76h80l-12 66H72z" fill="url(#gPinkFill)" stroke="#FF35D3" stroke-width="2" stroke-linejoin="round" filter="url(#glow)"/>
+      <clipPath id="potClip"><path d="M60 76h80l-12 66H72z"/></clipPath>
+      <g clip-path="url(#potClip)" stroke="#FF35D3" stroke-opacity=".55" stroke-width="1.2">
+        ${Array.from({length:9},(_,i)=>`<path d="M${40+i*16} 76l40 70M${160-i*16} 76l-40 70"/>`).join("")}
+      </g>
+      <path d="M56 74h88v6H56z" fill="#0A0B12" stroke="#FF35D3" stroke-width="2"/></svg>`,
+    vase: `<svg viewBox="0 0 200 160" aria-hidden="true">
+      <ellipse cx="100" cy="148" rx="40" ry="6" fill="#245BFF" opacity=".2"/>
+      <clipPath id="vaseClip"><path d="M78 142c-10-22-16-46-6-70 6-14 12-22 12-40h32c0 18 6 26 12 40 10 24 4 48-6 70z"/></clipPath>
+      <path d="M78 142c-10-22-16-46-6-70 6-14 12-22 12-40h32c0 18 6 26 12 40 10 24 4 48-6 70z" fill="url(#gFill)" ${S} filter="url(#glow)"/>
+      <g clip-path="url(#vaseClip)" fill="none" stroke-width="1.3">
+        ${Array.from({length:9},(_,i)=>`<path d="M${44+i*14} 150C${60+i*14} 110 ${30+i*14} 70 ${56+i*14} 26" stroke="${i%2?'#FF35D3':'#00F5FF'}" stroke-opacity=".5"/>`).join("")}
+      </g>
+      <ellipse cx="100" cy="32" rx="16" ry="4" fill="#050505" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="1.5"/>
+      <path d="M100 30c-2-10 4-18 12-22M100 30c-4-8-12-12-20-12" fill="none" stroke="#00F5FF" stroke-width="1.6"/></svg>`,
+    lamp: `<svg viewBox="0 0 200 160" aria-hidden="true">
+      <defs><radialGradient id="lampGlow" cx=".5" cy=".55" r=".5"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".35" stop-color="#FF35D3" stop-opacity=".55"/><stop offset="1" stop-color="#245BFF" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="100" cy="72" r="70" fill="url(#lampGlow)" opacity=".55"/>
+      <ellipse cx="100" cy="148" rx="44" ry="6" fill="#FF35D3" opacity=".25"/>
+      <circle cx="100" cy="70" r="46" fill="#0A0B12" ${S} filter="url(#glow)"/>
+      <clipPath id="lampClip"><circle cx="100" cy="70" r="45"/></clipPath>
+      <g clip-path="url(#lampClip)">
+        <circle cx="100" cy="72" r="30" fill="url(#lampGlow)"/>
+        <g fill="none" stroke="#0A0B12" stroke-width="5" stroke-linejoin="round">
+          <path d="M54 52l22 6 14-20M76 58l6 22-20 14M82 80l22 4 12-18-12-24-14-4M104 84l4 24 20 6M116 66l24-4M128 114l14-22-2-30M108 108l-26 6-20-20M82 114l-6 24M140 62l6-24M90 38l12-12"/>
+        </g>
+        <g fill="none" stroke="url(#gStroke)" stroke-width="1" opacity=".8">
+          <path d="M54 52l22 6 14-20M76 58l6 22-20 14M82 80l22 4 12-18-12-24-14-4M104 84l4 24 20 6M116 66l24-4M128 114l14-22-2-30M108 108l-26 6-20-20M82 114l-6 24M140 62l6-24M90 38l12-12"/>
+        </g>
+      </g>
+      <path d="M84 114h32l6 26H78z" fill="url(#gFill)" ${S}/>
+      <path d="M84 114h32l6 26H78z" fill="url(#layers)"/>
+      <path d="M72 140h56" ${S}/></svg>`,
+    spinner: `<svg viewBox="0 0 200 160" aria-hidden="true">
+      <ellipse cx="100" cy="148" rx="56" ry="6" fill="#245BFF" opacity=".2"/>
+      <g transform="translate(100 78)">
+        <g class="spin">
+          <polygon points="0,-38 33,19 -33,19" fill="url(#gStroke)" stroke="url(#gStroke)" stroke-width="44" stroke-linejoin="round" filter="url(#glow)"/>
+          <polygon points="0,-38 33,19 -33,19" fill="#0F1426" stroke="#0F1426" stroke-width="40" stroke-linejoin="round"/>
+          <polygon points="0,-38 33,19 -33,19" fill="url(#layers)" stroke="url(#layers)" stroke-width="40" stroke-linejoin="round"/>
+          ${[[0,-38,'#00F5FF'],[33,19,'#245BFF'],[-33,19,'#FF35D3']].map(([x,y,c])=>`<circle cx="${x}" cy="${y}" r="11" fill="#050505" stroke="${c}" stroke-width="2.5" filter="url(#glow)"/><circle cx="${x}" cy="${y}" r="4" fill="${c}" opacity=".6"/>`).join("")}
+        </g>
+        <circle r="15" fill="#0A0B12" stroke="#FFFFFF" stroke-opacity=".8" stroke-width="2"/>
+        <circle r="6" fill="url(#gStroke)"/>
+      </g>
+      <path d="M38 40a72 72 0 0 1 22-22M162 120a72 72 0 0 1-22 22" fill="none" stroke="#FFFFFF" stroke-opacity=".25" stroke-width="1.5" stroke-dasharray="3 5"/></svg>`
+  };
+
+  const products = [
+    { cat:"fashion", tag:"Fashion · Neu", art:"custom", img:"images/layer-cube-tee.webp", alt:"Layer Cube Tee: schwarzes T-Shirt mit 3D-gedrucktem TPU-Logo auf der Brust (Visualisierung)", name:"Layer Cube Tee – T-Shirt mit TPU-Logo", desc:"Schwarzes T-Shirt mit flexiblem, 3D-gedrucktem TPU-Logo auf der Brust. Die Schichtrillen leuchten in Cyan – jedes Logo bei uns gedruckt und von Hand aufgenäht.", price:"19,99 €", options:{ label:"Größe", values:["S","M","L","XL","XXL"] } },
+    { cat:"home vasen", tag:"Home & Living", art:"pot", img:"images/lattice-pot.webp", alt:"Lattice Pot: 3D-gedruckter Pflanztopf mit spiralförmigen Lamellen in Holzoptik auf hellem Untersetzer", name:"Lattice Pot – Designer-Pflanztopf", desc:"Spiralförmig gedrehte Lamellen in Holzoptik – eine Form, die nur der 3D-Druck möglich macht. Mit passendem Untersetzer.", price:"22,90 €" },
+    { cat:"home vasen", tag:"Vasen", art:"vase", img:"images/twist-vase.webp", alt:"Twist Vase: schwarze 3D-gedruckte Spiralvase mit kupferfarbenen Akzentringen", name:"Twist Vase – Spiralvase", desc:"Mattschwarze Spiralstruktur mit kupferfarbenen Akzenten – ein Statement-Piece für Regal, Sideboard oder Esstisch.", price:"24,90 €" },
+    { cat:"gaming", tag:"Gaming",        art:"controller", img:"images/dual-mount.webp", pos:"46% 50%", alt:"Dual Mount: 3D-gedruckter Ständer für zwei Gamecontroller mit Headset-Ablage", name:"Dual Mount – Controller-Halterung", desc:"Ständer für zwei Controller mit Headset-Ablage auf der Rückseite. Räumt dein Setup auf – passend für PS5-Controller.", price:"17,90 €" },
+    { cat:"gaming", tag:"Gaming",        art:"headset", img:"images/halo-stand.webp", alt:"Headset-Ständer: 3D-gedruckte Headset-Halterung zum Einhängen an der Tischkante, in mehreren Farben", name:"Headset-Ständer", desc:"Wird einfach an die Tischkante geklemmt – ohne Bohren. Hält dein Headset griffbereit und spart Platz auf dem Schreibtisch. In mehreren Farben.", price:"10,00 €" },
+    { cat:"light",  tag:"Deko & Licht",  art:"lamp", img:"images/voronoi-glow.webp", alt:"Glow: 3D-gedruckte Tischleuchten mit durchbrochener Zellstruktur in fünf Farben", name:"Glow – Designleuchte", desc:"Leuchte in Diamantform mit organischer Zellstruktur, die warmes Licht in faszinierende Muster verwandelt. In fünf Farbkombinationen.", price:"25,00 €" },
+    { cat:"fidgets", tag:"Fidgets", art:"spinner", img:"images/tri-spin.webp", pos:"50% 60%", alt:"Tri Spin: silberner 3D-gedruckter Fidget Spinner mit sichtbarer Schichtstruktur", name:"Tri Spin – Fidget Spinner", desc:"Ausbalancierter Spinner in Silber mit markanter Druckstruktur – liegt gut in der Hand, perfekt für Schreibtisch und Hosentasche.", price:"2,00 €" }
+  ];
+
+  const grid = document.getElementById("productGrid");
+  const priceNum = s => { const m = /([0-9]+(?:,[0-9]{1,2})?)\s*€/.exec(s || ""); return m ? parseFloat(m[1].replace(",", ".")) : 0; };
+  grid.innerHTML = products.map((p,i) => `
+    <article class="card reveal" data-cats="${p.cat}" data-d="${i%3}">
+      ${p.img
+        ? `<div class="card-media photo"><span class="tag">${p.tag}</span><span class="fx-print" aria-hidden="true"></span><span class="fx-scan" aria-hidden="true"></span><i class="hud tl" aria-hidden="true"></i><i class="hud tr" aria-hidden="true"></i><i class="hud bl" aria-hidden="true"></i><i class="hud br" aria-hidden="true"></i><span class="fx-status" aria-hidden="true">PRINT COMPLETE</span><img src="${p.img}"${p.pos ? ` style="object-position:${p.pos}"` : ""} alt="${p.alt || p.name}" width="400" height="300" loading="lazy" decoding="async"></div>`
+        : `<div class="card-media" role="img" aria-label="Produktvisualisierung: ${p.name}"><span class="tag">${p.tag}</span>${art[p.art]}</div>`}
+      <div class="card-body">
+        <h3>${p.name}</h3>
+        <p>${p.desc}</p>
+        ${p.options ? `<div class="opt" role="radiogroup" aria-label="${p.options.label}"><span class="opt-label">${p.options.label}</span>${p.options.values.map((v, k) => `<button type="button" class="opt-btn" role="radio" aria-checked="${k === 2}" data-pid="${i}" data-val="${v}">${v}</button>`).join("")}</div>` : ""}
+        <div class="card-foot">
+          <div class="price">${p.quote ? "<small>PREIS</small>" : (p.from ? "<small>AB</small>" : "<small>PREIS</small>")}${p.price}</div>
+          ${priceNum(p.price) ? `<button type="button" class="btn btn-primary btn-sm add-cart" data-pid="${i}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg>In den Warenkorb</button>`
+            : `<a href="#kontakt" class="btn btn-ghost btn-sm" data-subject="Anfrage: ${p.name}">Anfragen</a>`}
+        </div>
+        ${priceNum(p.price) ? `<a href="#kontakt" class="ask-link" data-subject="Anfrage: ${p.name}">Frage zum Produkt?</a>` : ""}
+      </div>
+    </article>`).join("");
+
+  /* ================= THEME (Tag / Nacht) ================= */
+  const root = document.documentElement, themeBtn = document.getElementById("themeToggle");
+  const metaTheme = document.querySelector('meta[name="theme-color"]');
+  const syncThemeUI = () => {
+    const light = root.getAttribute("data-theme") === "light";
+    themeBtn.setAttribute("aria-label", light ? "Zum Nachtmodus wechseln" : "Zum Tagmodus wechseln");
+    metaTheme && metaTheme.setAttribute("content", light ? "#F3F4F8" : "#050505");
+  };
+  const applyTheme = light => {
+    light ? root.setAttribute("data-theme", "light") : root.removeAttribute("data-theme");
+    try { localStorage.setItem("3dlab-theme", light ? "light" : "dark"); } catch (e) {}
+    syncThemeUI();
+  };
+  syncThemeUI();
+  themeBtn.addEventListener("click", e => {
+    const toLight = root.getAttribute("data-theme") !== "light";
+    const reduceM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (document.startViewTransition && !reduceM) {
+      const r = themeBtn.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+      const end = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+      const vt = document.startViewTransition(() => applyTheme(toLight));
+      vt.ready.then(() => root.animate(
+        { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${end}px at ${x}px ${y}px)`] },
+        { duration: 750, easing: "cubic-bezier(.22,1,.36,1)", pseudoElement: "::view-transition-new(root)" }
+      )).catch(() => {});
+    } else {
+      root.classList.add("theme-fade"); applyTheme(toLight);
+      setTimeout(() => root.classList.remove("theme-fade"), 650);
+    }
+  });
+
+  /* ================= HOVER TILT ================= */
+  const canTilt = window.matchMedia("(hover: hover) and (pointer: fine)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  grid.querySelectorAll(".card").forEach(card => {
+    card.addEventListener("transitionend", e => { if (e.propertyName === "opacity" && card.classList.contains("in")) card.classList.add("ready"); }, { once:false });
+    if (!canTilt) return;
+    card.addEventListener("pointermove", e => {
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      card.classList.add("tilting");
+      card.style.setProperty("--mx", (x * 100) + "%");
+      card.style.setProperty("--my", (y * 100) + "%");
+      card.style.setProperty("--rx", ((0.5 - y) * 9).toFixed(2) + "deg");
+      card.style.setProperty("--ry", ((x - 0.5) * 11).toFixed(2) + "deg");
+      card.style.setProperty("--px", ((0.5 - x) * 14).toFixed(1));
+      card.style.setProperty("--py", ((0.5 - y) * 10).toFixed(1));
+    });
+    card.addEventListener("pointerleave", () => {
+      card.classList.remove("tilting");
+      ["--rx","--ry","--px","--py"].forEach(v => card.style.setProperty(v, 0));
+    });
+  });
+  setTimeout(() => grid.querySelectorAll(".card.in").forEach(c => c.classList.add("ready")), 1500);
+
+  /* ================= FOLDERS ================= */
+  const ICONS = {
+    all:    '<path d="M3 7.5a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+    home:   '<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5h4v5"/>',
+    vasen:  '<path d="M9 3h6M10 3v3c0 2-4 4-4 9a6 6 0 0 0 12 0c0-5-4-7-4-9V3"/>',
+    moebel: '<path d="M6 4v9h12V4"/><path d="M4 13h16v3H4z"/><path d="M6 16v4M18 16v4"/>',
+    gaming: '<path d="M7 8h10a5 5 0 0 1 4.6 7l-.4 1a2.4 2.4 0 0 1-4 .6L15.5 15h-7l-1.7 1.6a2.4 2.4 0 0 1-4-.6l-.4-1A5 5 0 0 1 7 8z"/><path d="M8 10.5v3M6.5 12h3"/><circle cx="16" cy="11" r=".8"/><circle cx="17.6" cy="12.8" r=".8"/>',
+    light:  '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
+    fashion:'<path d="M8.5 3.5 4 5.5 2.5 10l3 1.2V20.5h13V11.2l3-1.2L20 5.5l-4.5-2a3.5 3.5 0 0 1-7 0z"/>',
+    fidgets:'<circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="5.2" r="2.6"/><circle cx="6.1" cy="15.4" r="2.6"/><circle cx="17.9" cy="15.4" r="2.6"/>'
+  };
+  const FOLDERS = [
+    { id:"all",     name:"Alle Produkte", c:"#00F5FF", a:"rgba(0,245,255,.4)" },
+    { id:"fashion", name:"Fashion",       c:"#AEB6CC", a:"rgba(174,182,204,.42)" },
+    { id:"home",    name:"Home & Living", c:"#3DDC97", a:"rgba(61,220,151,.4)" },
+    { id:"vasen",   name:"Vasen",         c:"#FFB020", a:"rgba(255,176,32,.4)" },
+    { id:"moebel",  name:"Möbel",         c:"#B07CFF", a:"rgba(176,124,255,.4)", soon:true },
+    { id:"gaming",  name:"Gaming",        c:"#245BFF", a:"rgba(36,91,255,.5)" },
+    { id:"light",   name:"Deko & Licht",  c:"#FF8A3D", a:"rgba(255,138,61,.4)" },
+    { id:"fidgets", name:"Fidgets",       c:"#FF35D3", a:"rgba(255,53,211,.45)" }
+  ];
+  const inFolder = (p, id) => id === "all" || p.cat.split(" ").includes(id);
+  const foldersEl = document.getElementById("folders");
+  foldersEl.innerHTML = FOLDERS.map(f => {
+    const items = products.filter(p => inFolder(p, f.id) && p.img).slice(0, 2);
+    const n = products.filter(p => inFolder(p, f.id)).length;
+    const sheets = items.length
+      ? items.map((p, i) => `<span class="folder-sheet s${i + 1}"><img src="${p.img}" alt="" loading="lazy" decoding="async"></span>`).reverse().join("")
+      : `<span class="folder-sheet s1 blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${ICONS[f.id]}</svg></span>`;
+    return `<button class="folder" type="button" data-folder="${f.id}" aria-pressed="${f.id === "all"}" style="--fc:${f.c};--fa:${f.a}" aria-label="Ordner ${f.name}, ${f.soon ? "bald verfügbar" : n + " Produkte"}">
+      <span class="folder-back" aria-hidden="true"></span>
+      ${sheets}
+      <span class="folder-front" aria-hidden="true">
+        <span class="folder-row"><span class="folder-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${ICONS[f.id]}</svg></span>
+        <span class="folder-meta">${f.soon ? "Bald" : String(n).padStart(2, "0")}</span></span>
+        <span class="folder-name">${f.name}</span>
+      </span>
+    </button>`;
+  }).join("");
+
+  const folderPath = document.getElementById("folderPath"), folderCount = document.getElementById("folderCount");
+  const slug = id => ({ all:"alle", fashion:"fashion", home:"home-living", vasen:"vasen", moebel:"moebel", gaming:"gaming", light:"deko-licht", fidgets:"fidgets" })[id];
+  const openFolder = id => {
+    foldersEl.querySelectorAll(".folder").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.folder === id)));
+    let shown = 0;
+    grid.querySelectorAll(".card").forEach(card => {
+      const show = id === "all" || card.dataset.cats.split(" ").includes(id);
+      card.classList.toggle("hide", !show);
+      card.classList.remove("swap");
+      if (show) { shown++; card.classList.add("in", "ready"); void card.offsetWidth; card.classList.add("swap"); }
+    });
+    const old = grid.querySelector(".empty-folder"); old && old.remove();
+    if (!shown) {
+      const f = FOLDERS.find(x => x.id === id);
+      grid.insertAdjacentHTML("beforeend", `<div class="empty-folder">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICONS[id]}</svg></div>
+        <div><h3>${f.name} – bald im Shop</h3><p>Wir arbeiten gerade an den ersten Designs für diesen Ordner. Du hast schon eine Idee oder brauchst ein Teil nach Maß? Schreib uns – wir drucken es individuell für dich.</p></div>
+        <a href="#kontakt" class="btn btn-primary btn-sm" data-subject="Anfrage: ${f.name}">Jetzt anfragen</a>
+      </div>`);
+    }
+    folderPath.innerHTML = `<span class="dim">/produkte/</span><b>${slug(id)}</b>`;
+    folderCount.textContent = shown ? `${shown} ${shown === 1 ? "Produkt" : "Produkte"}` : "Bald verfügbar";
+  };
+  foldersEl.addEventListener("click", e => {
+    const b = e.target.closest(".folder"); if (!b) return;
+    openFolder(b.dataset.folder);
+    if (foldersEl.scrollWidth > foldersEl.clientWidth) foldersEl.scrollTo({ left: b.offsetLeft - (foldersEl.clientWidth - b.offsetWidth) / 2, behavior: "smooth" });
+  });
+  folderCount.textContent = `${products.length} Produkte`;
+
+  /* ================= SHOP: WARENKORB + PAYPAL ================= */
+  const fmt = n => n.toFixed(2).replace(".", ",") + " €";
+  const $ = id => document.getElementById(id);
+  const sel = {};
+  products.forEach((p, i) => { if (p.options) sel[i] = p.options.values[Math.min(2, p.options.values.length - 1)]; });
+  let cart = [];
+  try { cart = JSON.parse(localStorage.getItem("3dlab-cart") || "[]").filter(it => products[it.pid] && priceNum(products[it.pid].price) && it.qty > 0); } catch (e) { cart = []; }
+  const saveCart = () => { try { localStorage.setItem("3dlab-cart", JSON.stringify(cart)); } catch (e) {} };
+  const totals = () => {
+    const items = Math.round(cart.reduce((a, it) => a + priceNum(products[it.pid].price) * it.qty, 0) * 100) / 100;
+    const ship = !items ? 0 : (FREE_SHIPPING_FROM && items >= FREE_SHIPPING_FROM ? 0 : SHIPPING);
+    return { items, ship, total: Math.round((items + ship) * 100) / 100 };
+  };
+  const drawer = $("cartDrawer"), scrim = $("cartScrim"), cartBtn = $("cartToggle"), badge = $("cartBadge");
+  const nextBtn = $("cartNext"), backBtn = $("cartBack");
+  let step = 1, orderNo = "";
+  const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" })[c]);
+
+  let toastT;
+  const toast = msg => { const t = $("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("show"), 2400); };
+
+  const renderCart = () => {
+    const count = cart.reduce((a, it) => a + it.qty, 0);
+    badge.hidden = !count; badge.textContent = count;
+    cartBtn.setAttribute("aria-label", count ? `Warenkorb öffnen, ${count} Artikel` : "Warenkorb öffnen");
+    $("cartItems").innerHTML = cart.map((it, k) => {
+      const p = products[it.pid];
+      return `<li class="cart-item">
+        <img src="${p.img}" alt="">
+        <div><h4>${esc(p.name)}</h4>${it.opt ? `<div class="var">${esc(p.options.label)}: ${esc(it.opt)}</div>` : ""}<div class="ip">${fmt(priceNum(p.price) * it.qty)}</div></div>
+        <div class="qty"><button type="button" data-q="-1" data-k="${k}" aria-label="Menge verringern">−</button><span>${it.qty}</span><button type="button" data-q="1" data-k="${k}" aria-label="Menge erhöhen">+</button></div>
+      </li>`;
+    }).join("");
+    $("cartEmpty").hidden = !!cart.length;
+    const t = totals();
+    $("sumItems").textContent = fmt(t.items);
+    $("sumShip").textContent = !t.items ? "–" : t.ship ? fmt(t.ship) : "kostenlos";
+    $("sumTotal").textContent = fmt(t.total);
+    if (step === 1) nextBtn.disabled = !cart.length;
+    if (!cart.length && step > 1 && step < 4) goStep(1);
+  };
+
+  const goStep = n => {
+    step = n; drawer.dataset.step = n;
+    drawer.querySelectorAll(".cart-steps li").forEach(li => li.classList.toggle("on", +li.dataset.s <= n));
+    $("cartTitle").textContent = ["", "Dein Warenkorb", "Lieferadresse", "Bezahlen", "Bestellung abgeschlossen"][n];
+    $("cartStepLabel").textContent = n < 4 ? `Schritt ${n} von 3` : "Fertig";
+    backBtn.hidden = n === 1;
+    nextBtn.hidden = n === 3;
+    nextBtn.disabled = n === 1 && !cart.length;
+    nextBtn.textContent = n === 1 ? "Zur Kasse" : "Weiter zur Zahlung";
+    if (n === 3) setupPayment();
+    const first = drawer.querySelector(`[data-step="${n}"] input, [data-step="${n}"] button`);
+    if (n === 2 && first) setTimeout(() => first.focus(), 350);
+  };
+
+  let lastFocusCart = null;
+  const openCart = () => {
+    lastFocusCart = document.activeElement;
+    scrim.hidden = false; requestAnimationFrame(() => scrim.classList.add("show"));
+    drawer.classList.add("open"); drawer.setAttribute("aria-hidden", "false"); cartBtn.setAttribute("aria-expanded", "true");
+    if (step === 4) goStep(1);
+    if (lenis) lenis.stop();
+    setTimeout(() => $("cartClose").focus(), 300);
+  };
+  const closeCart = () => {
+    scrim.classList.remove("show"); setTimeout(() => { scrim.hidden = true; }, 400);
+    drawer.classList.remove("open"); drawer.setAttribute("aria-hidden", "true"); cartBtn.setAttribute("aria-expanded", "false");
+    if (lenis) lenis.start();
+    if (step === 4) goStep(1);
+    lastFocusCart && lastFocusCart.focus && lastFocusCart.focus();
+  };
+  cartBtn.addEventListener("click", openCart);
+  $("cartClose").addEventListener("click", closeCart);
+  scrim.addEventListener("click", closeCart);
+  drawer.addEventListener("click", e => { if (e.target.closest("[data-close-cart]")) closeCart(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && drawer.classList.contains("open") && !document.querySelector(".modal.open")) closeCart(); });
+
+  // Größe wählen + in den Warenkorb
+  grid.addEventListener("click", e => {
+    const o = e.target.closest(".opt-btn");
+    if (o) {
+      o.parentElement.querySelectorAll(".opt-btn").forEach(b => b.setAttribute("aria-checked", String(b === o)));
+      sel[o.dataset.pid] = o.dataset.val; return;
+    }
+    const add = e.target.closest(".add-cart");
+    if (!add) return;
+    const pid = +add.dataset.pid, opt = sel[pid] || null;
+    const ex = cart.find(it => it.pid === pid && it.opt === opt);
+    ex ? ex.qty++ : cart.push({ pid, opt, qty: 1 });
+    saveCart(); renderCart();
+    cartBtn.classList.remove("bump"); void cartBtn.offsetWidth; cartBtn.classList.add("bump");
+    toast(`${products[pid].name.split(" – ")[0]}${opt ? " (" + opt + ")" : ""} liegt im Warenkorb`);
+  });
+  $("cartItems").addEventListener("click", e => {
+    const b = e.target.closest("[data-q]"); if (!b) return;
+    const it = cart[+b.dataset.k]; it.qty += +b.dataset.q;
+    if (it.qty <= 0) cart.splice(+b.dataset.k, 1);
+    saveCart(); renderCart();
+  });
+
+  // Checkout-Formular
+  const coFields = ["coFirst", "coLast", "coEmail", "coStreet", "coZip", "coCity"].map(id => $(id));
+  const coValid = () => {
+    let ok = true;
+    coFields.forEach(f => {
+      const good = f.id === "coEmail" ? /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.value.trim()) : f.value.trim().length >= (f.id === "coZip" ? 4 : 2);
+      f.closest(".field").classList.toggle("invalid", !good); f.setAttribute("aria-invalid", String(!good));
+      if (!good && ok) { f.focus(); ok = false; }
+    });
+    return ok;
+  };
+  coFields.forEach(f => f.addEventListener("input", () => f.closest(".field").classList.remove("invalid")));
+  const customer = () => ({ first: $("coFirst").value.trim(), last: $("coLast").value.trim(), email: $("coEmail").value.trim(), street: $("coStreet").value.trim(), zip: $("coZip").value.trim(), city: $("coCity").value.trim(), country: $("coCountry").value });
+
+  nextBtn.addEventListener("click", () => {
+    if (step === 1 && cart.length) goStep(2);
+    else if (step === 2 && coValid()) goStep(3);
+  });
+  $("checkoutForm").addEventListener("submit", e => { e.preventDefault(); if (coValid()) goStep(3); });
+  backBtn.addEventListener("click", () => goStep(Math.max(1, step - 1)));
+
+  // Bezahlen
+  const terms = $("coTerms"), slot = $("paypalButtons"), fb = $("paypalFallback");
+  const termsOk = () => terms.checked;
+  terms.addEventListener("change", () => { slot.classList.toggle("locked", !termsOk()); $("termsWrap").classList.toggle("invalid", false); fb.querySelectorAll(".needs-terms").forEach(b => b.classList.toggle("locked", !termsOk())); });
+  const orderText = () => {
+    const c = customer(), t = totals();
+    return `Bestellung ${orderNo}\n\n` + cart.map(it => `${it.qty} × ${products[it.pid].name}${it.opt ? " (" + it.opt + ")" : ""} – ${fmt(priceNum(products[it.pid].price) * it.qty)}`).join("\n") +
+      `\n\nZwischensumme: ${fmt(t.items)}\nVersand: ${fmt(t.ship)}\nGesamt: ${fmt(t.total)}\n\nLieferadresse:\n${c.first} ${c.last}\n${c.street}\n${c.zip} ${c.city}\n${c.country}\nE-Mail: ${c.email}`;
+  };
+  const finish = ref => {
+    cart = []; saveCart(); renderCart();
+    $("doneText").innerHTML = `Bestellnummer <b>${esc(orderNo)}</b>${ref ? ` · PayPal-ID ${esc(ref)}` : ""}.<br>Eine Bestätigung kommt per E-Mail. Wir drucken deine Bestellung und melden uns, sobald sie unterwegs ist.`;
+    goStep(4);
+  };
+  let ppPromise = null;
+  const loadPayPal = () => ppPromise || (ppPromise = new Promise((res, rej) => {
+    if (window.paypal) return res();
+    const sc = document.createElement("script");
+    sc.src = `https://www.paypal.com/sdk/js?client-id=${encodeURIComponent(PAYPAL_CLIENT_ID)}&currency=EUR&intent=capture&locale=de_DE&components=buttons`;
+    sc.onload = () => window.paypal ? res() : rej(); sc.onerror = rej;
+    document.head.appendChild(sc);
+    setTimeout(() => window.paypal || rej(), 9000);
+  }));
+  const showFallback = sdkFailed => {
+    const t = totals();
+    const mail = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Bestellung " + orderNo)}&body=${encodeURIComponent(orderText())}`;
+    let html = "";
+    if (PAYPAL_ME) {
+      html += `<p>${sdkFailed ? "PayPal konnte hier nicht direkt geladen werden. " : ""}Bezahle in zwei Schritten:</p>
+        <a class="btn btn-primary btn-sm needs-terms" href="${mail}">1 · Bestellung per E-Mail senden</a>
+        <a class="btn btn-paypal needs-terms" href="https://www.paypal.com/paypalme/${encodeURIComponent(PAYPAL_ME)}/${t.total.toFixed(2)}EUR" target="_blank" rel="noopener">2 · ${fmt(t.total)} mit <b>Pay</b><i>Pal</i> zahlen</a>
+        <p style="margin:0;font-size:13px">Verwendungszweck: <b>${esc(orderNo)}</b> · E-Mail: ${esc(CONTACT_EMAIL)}</p>
+        <button type="button" class="btn btn-ghost btn-sm needs-terms" id="paidBtn">Ich habe bezahlt</button>`;
+    } else {
+      html += `<div class="setup-note"><b>PayPal ist noch nicht verbunden.</b> Trage im Skript <code>PAYPAL_CLIENT_ID</code> (echte PayPal-Buttons) oder <code>PAYPAL_ME</code> (PayPal.Me-Link) ein. ${sdkFailed ? "Hinweis: In dieser Vorschau blockiert der Browser das PayPal-Skript – auf deiner eigenen Domain funktioniert es." : ""}</div>
+        <a class="btn btn-paypal needs-terms" href="${mail}">Bestellung per E-Mail senden · ${fmt(t.total)}</a>`;
+    }
+    fb.innerHTML = html; fb.hidden = false;
+    fb.querySelectorAll(".needs-terms").forEach(b => b.classList.toggle("locked", !termsOk()));
+    const paid = $("paidBtn"); paid && paid.addEventListener("click", () => finish(""));
+  };
+  fb.addEventListener("click", e => { const b = e.target.closest(".needs-terms"); if (b && !termsOk()) { e.preventDefault(); $("termsWrap").classList.add("invalid"); terms.focus(); } });
+  const setupPayment = () => {
+    orderNo = orderNo || "3DL-" + Date.now().toString(36).toUpperCase().slice(-6);
+    const c = customer(), t = totals();
+    $("coSummary").innerHTML = cart.map(it => `<div class="ln"><span>${it.qty} × ${esc(products[it.pid].name.split(" – ")[0])}${it.opt ? " (" + esc(it.opt) + ")" : ""}</span><span>${fmt(priceNum(products[it.pid].price) * it.qty)}</span></div>`).join("") +
+      `<div class="ln"><span>Versand</span><span>${t.ship ? fmt(t.ship) : "kostenlos"}</span></div><div class="ln"><b>Gesamt</b><b>${fmt(t.total)}</b></div>
+       <div style="margin-top:6px">Lieferung an <b>${esc(c.first)} ${esc(c.last)}</b>, ${esc(c.street)}, ${esc(c.zip)} ${esc(c.city)}</div>`;
+    slot.innerHTML = ""; fb.hidden = true; slot.classList.toggle("locked", !termsOk());
+    if (!PAYPAL_CLIENT_ID) return showFallback(false);
+    loadPayPal().then(() => {
+      window.paypal.Buttons({
+        style: { layout: "vertical", color: "gold", shape: "pill", label: "pay", height: 48 },
+        onClick: (d, actions) => { if (!termsOk()) { $("termsWrap").classList.add("invalid"); return actions.reject(); } return actions.resolve(); },
+        createOrder: (d, actions) => {
+          const c2 = customer(), t2 = totals();
+          return actions.order.create({
+            intent: "CAPTURE",
+            purchase_units: [{
+              reference_id: orderNo, description: "3DLAB Bestellung " + orderNo, invoice_id: orderNo,
+              amount: { currency_code: "EUR", value: t2.total.toFixed(2), breakdown: { item_total: { currency_code: "EUR", value: t2.items.toFixed(2) }, shipping: { currency_code: "EUR", value: t2.ship.toFixed(2) } } },
+              items: cart.map(it => ({ name: (products[it.pid].name + (it.opt ? ` (${it.opt})` : "")).slice(0, 127), quantity: String(it.qty), unit_amount: { currency_code: "EUR", value: priceNum(products[it.pid].price).toFixed(2) } })),
+              shipping: { name: { full_name: `${c2.first} ${c2.last}` }, address: { address_line_1: c2.street, admin_area_2: c2.city, postal_code: c2.zip, country_code: c2.country } }
+            }],
+            application_context: { brand_name: "3DLAB", shipping_preference: "SET_PROVIDED_ADDRESS", locale: "de-DE" }
+          });
+        },
+        onApprove: (d, actions) => actions.order.capture().then(det => finish(det.id)),
+        onError: () => toast("Die Zahlung hat nicht geklappt – bitte erneut versuchen.")
+      }).render("#paypalButtons");
+    }).catch(() => showFallback(true));
+  };
+
+  renderCart(); goStep(1);
+
+  /* ================= NAV ================= */
+  const nav = document.getElementById("nav");
+  const burger = document.getElementById("burger");
+  const onScroll = () => nav.classList.toggle("scrolled", window.scrollY > 20);
+  onScroll(); window.addEventListener("scroll", onScroll, { passive:true });
+  const closeMenu = () => { nav.classList.remove("open"); burger.setAttribute("aria-expanded","false"); burger.setAttribute("aria-label","Menü öffnen"); };
+  burger.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    burger.setAttribute("aria-expanded", String(open));
+    burger.setAttribute("aria-label", open ? "Menü schließen" : "Menü öffnen");
+  });
+  document.querySelectorAll(".nav-links a").forEach(a => a.addEventListener("click", closeMenu));
+
+  const links = [...document.querySelectorAll(".nav-links a")];
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) links.forEach(l => l.classList.toggle("active", l.getAttribute("href") === "#" + e.target.id));
+    });
+  }, { rootMargin:"-45% 0px -50% 0px" });
+  document.querySelectorAll("main section[id]").forEach(s => spy.observe(s));
+
+  /* ================= REVEAL ================= */
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold:.12, rootMargin:"0px 0px -40px 0px" });
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+  /* ================= PREFILL SUBJECT FROM CTA ================= */
+  const subjectInput = document.getElementById("subject");
+  document.addEventListener("click", e => {
+    const t = e.target.closest("[data-subject]");
+    if (t) { subjectInput.value = t.dataset.subject; setTimeout(() => document.getElementById("name").focus({ preventScroll:true }), 700); }
+  });
+
+  /* ================= FORM ================= */
+  const form = document.getElementById("contactForm");
+  const fields = {
+    name:    { el:document.getElementById("name"),    ok:v => v.trim().length >= 2 },
+    email:   { el:document.getElementById("email"),   ok:v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) },
+    message: { el:document.getElementById("message"), ok:v => v.trim().length >= 10 }
+  };
+  const privacy = document.getElementById("privacy");
+  const validate = () => {
+    let valid = true;
+    Object.values(fields).forEach(f => {
+      const ok = f.ok(f.el.value);
+      f.el.closest(".field").classList.toggle("invalid", !ok);
+      f.el.setAttribute("aria-invalid", String(!ok));
+      if (!ok && valid) { f.el.focus(); valid = false; }
+    });
+    privacy.closest(".check").classList.toggle("invalid", !privacy.checked);
+    if (!privacy.checked && valid) { privacy.focus(); valid = false; }
+    return valid;
+  };
+  Object.values(fields).forEach(f => f.el.addEventListener("input", () => {
+    if (f.el.closest(".field").classList.contains("invalid") && f.ok(f.el.value)) f.el.closest(".field").classList.remove("invalid");
+  }));
+  privacy.addEventListener("change", () => privacy.checked && privacy.closest(".check").classList.remove("invalid"));
+
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    if (!validate()) return;
+    const data = { name:fields.name.el.value.trim(), email:fields.email.el.value.trim(), subject:subjectInput.value.trim() || "Anfrage über 3DLAB.de", message:fields.message.el.value.trim() };
+    const btn = form.querySelector('button[type="submit"]');
+
+    if (FORM_ENDPOINT) {
+      btn.disabled = true; btn.firstChild.textContent = "Wird gesendet … ";
+      try {
+        const res = await fetch(FORM_ENDPOINT, { method:"POST", headers:{ "Content-Type":"application/json", "Accept":"application/json" }, body:JSON.stringify(data) });
+        if (!res.ok) throw new Error();
+        document.getElementById("successTitle").textContent = "Danke für deine Anfrage!";
+        document.getElementById("successText").textContent = "Wir haben deine Nachricht erhalten und melden uns schnellstmöglich bei dir.";
+        document.getElementById("mailtoBtn").style.display = "none";
+        form.classList.add("sent"); return;
+      } catch { /* Fallback auf E-Mail */ }
+      finally { btn.disabled = false; btn.firstChild.textContent = "Anfrage senden "; }
+    }
+    const body = `Name: ${data.name}\nE-Mail: ${data.email}\n\n${data.message}`;
+    document.getElementById("mailtoBtn").href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(body)}`;
+    form.classList.add("sent");
+  });
+  document.getElementById("resetForm").addEventListener("click", () => { form.reset(); form.classList.remove("sent"); });
+
+  /* ================= MODALS ================= */
+  let lastFocus = null;
+  const openModal = id => { const m = document.getElementById("modal-" + id); if (!m) return; lastFocus = document.activeElement; m.classList.add("open"); m.querySelector("[data-close]").focus(); document.body.style.overflow = "hidden"; lenis && lenis.stop(); };
+  const closeModal = m => { m.classList.remove("open"); document.body.style.overflow = ""; lenis && !document.getElementById("cartDrawer").classList.contains("open") && lenis.start(); lastFocus && lastFocus.focus(); };
+  document.querySelectorAll("[data-modal]").forEach(b => b.addEventListener("click", e => { e.preventDefault(); openModal(b.dataset.modal); }));
+  document.querySelectorAll(".modal").forEach(m => {
+    m.addEventListener("click", e => { if (e.target === m || e.target.closest("[data-close]")) closeModal(m); });
+  });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll(".modal.open").forEach(closeModal); });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  /* ================= HERO: 3D print simulation ================= */
+  const canvas = document.getElementById("heroCanvas");
+  const ctx = canvas.getContext("2d");
+  const layerNo = document.getElementById("layerNo");
+  const printState = document.getElementById("printState");
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W, H, DPR, cx, cy, scale, visible = true;
+  const RINGS = 140, SEG = 96, HALF = 1.15, TAU = Math.PI * 2;
+  const T_PRINT = 15, T_HOLD = 3.6, T_UNDO = 1.6, T_CYCLE = T_PRINT + T_HOLD + T_UNDO;
+  const ease = x => 0.5 - 0.5 * Math.cos(Math.PI * Math.min(1, Math.max(0, x)));
+
+  const resize = () => {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    W = canvas.clientWidth; H = canvas.clientHeight;
+    canvas.width = W * DPR; canvas.height = H * DPR;
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    const mobile = W < 1024;
+    cx = mobile ? W * 0.62 : W * 0.70;
+    cy = mobile ? H * 0.31 : H * 0.53;
+    scale = Math.min(W, H) * (mobile ? 0.28 : 0.275);
+  };
+  resize(); window.addEventListener("resize", resize);
+
+  // Vase silhouette: wide bulb, slim neck, flared lip – with twisted ribs
+  const profile = t => {
+    const bulb = Math.exp(-Math.pow((t - 0.30) / 0.27, 2));
+    const lip = t > 0.8 ? Math.pow((t - 0.8) / 0.2, 2) : 0;
+    return 0.25 + 0.48 * bulb + 0.17 * lip + 0.05 * (1 - t);
+  };
+  const RIBS = 10, TWIST = 11;
+  const radius = (t, a) => profile(t) * (1 + 0.055 * Math.sin(a * RIBS + t * TWIST));
+
+  const STOPS = [[0, [0, 245, 255]], [0.55, [36, 91, 255]], [1, [255, 53, 211]]];
+  const gradAt = t => {
+    for (let i = 1; i < STOPS.length; i++) if (t <= STOPS[i][0]) {
+      const [t0, c0] = STOPS[i - 1], [t1, c1] = STOPS[i], k = (t - t0) / (t1 - t0);
+      return c0.map((v, j) => Math.round(v + (c1[j] - v) * k));
+    }
+    return STOPS[STOPS.length - 1][1];
+  };
+  const mix = (a, b, k) => a.map((v, i) => Math.round(v + (b[i] - v) * k));
+  const rgba = (c, a) => `rgba(${c[0]},${c[1]},${c[2]},${a})`;
+
+  // Pre-computed geometry (object space) + projection buffers
+  const geo = [], proj = [];
+  for (let r = 0; r < RINGS; r++) {
+    const t = r / (RINGS - 1), pts = new Float32Array((SEG + 1) * 2);
+    for (let s = 0; s <= SEG; s++) { const a = (s / SEG) * TAU, rr = radius(t, a); pts[s * 2] = Math.cos(a) * rr; pts[s * 2 + 1] = Math.sin(a) * rr; }
+    geo.push({ t, y: -HALF + t * 2 * HALF, pts, col: gradAt(t) });
+    proj.push(new Float32Array((SEG + 1) * 3));
+  }
+
+  let cr = 1, sr = 0, ct = 1, st = 0;
+  const project = (x, y, z) => {
+    const rx = x * cr - z * sr, rz = x * sr + z * cr;
+    const ry = y * ct - rz * st, rz2 = y * st + rz * ct;
+    const p = 3.4 / (3.4 + rz2);
+    return [cx + rx * scale * p, cy - ry * scale * p, rz2];
+  };
+  const projectRing = r => {
+    const g = geo[r], out = proj[r];
+    for (let s = 0; s <= SEG; s++) {
+      const q = project(g.pts[s * 2], g.y, g.pts[s * 2 + 1]);
+      out[s * 3] = q[0]; out[s * 3 + 1] = q[1]; out[s * 3 + 2] = q[2];
+    }
+  };
+  // stroke the part of a projected ring that faces front (z<0) or back (z>=0)
+  const strokeSide = (r, front, upto = SEG) => {
+    const o = proj[r]; let pen = false;
+    for (let s = 0; s < upto; s++) {
+      const z1 = o[s * 3 + 2], z2 = o[s * 3 + 5];
+      const ok = front ? (z1 < 0.02 || z2 < 0.02) : (z1 >= -0.02 || z2 >= -0.02);
+      if (ok) { if (!pen) { ctx.moveTo(o[s * 3], o[s * 3 + 1]); pen = true; } ctx.lineTo(o[s * 3 + 3], o[s * 3 + 4]); }
+      else pen = false;
+    }
+  };
+
+  let pmx = 0, pmy = 0, smx = 0, smy = 0;
+  if (!reduce) window.addEventListener("pointermove", e => { pmx = e.clientX / innerWidth * 2 - 1; pmy = e.clientY / innerHeight * 2 - 1; }, { passive: true });
+
+  let last = performance.now(), t0 = last, lastLayer = -1;
+
+  const draw = now => {
+    if (!visible) { last = now; requestAnimationFrame(draw); return; }
+    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    const time = Math.max(0, (now - t0) / 1000);
+    const c = reduce ? T_PRINT * 0.8 : time % T_CYCLE;
+    const printing = c < T_PRINT, holding = !printing && c < T_PRINT + T_HOLD;
+    // time-lapse: smooth eased growth, hold, then rewind
+    const P = printing ? ease(c / T_PRINT) * RINGS : holding ? RINGS : (1 - ease((c - T_PRINT - T_HOLD) / T_UNDO)) * RINGS;
+    const printed = Math.min(RINGS, Math.floor(P)), frac = P - Math.floor(P);
+    const fade = 1;
+    const pulse = holding ? (0.5 - 0.5 * Math.cos((c - T_PRINT) * 2.4)) : 0;
+
+    const shownLayer = Math.max(1, Math.min(RINGS, printed + (printing ? 1 : 0)));
+    if (shownLayer !== lastLayer && layerNo) { layerNo.textContent = String(shownLayer).padStart(3, "0"); lastLayer = shownLayer; }
+    if (printState) printState.textContent = printing ? "TIMELAPSE" : holding ? "COMPLETE" : "RESET";
+
+    smx += (pmx - smx) * 0.04; smy += (pmy - smy) * 0.04;
+    const rot = (reduce ? 0.7 : time * 0.16) + smx * 0.6;
+    const tilt = 0.34 + smy * 0.12;
+    cr = Math.cos(rot); sr = Math.sin(rot); ct = Math.cos(tilt); st = Math.sin(tilt);
+
+    const LIGHT = document.documentElement.getAttribute("data-theme") === "light";
+    const HOT = LIGHT ? [255, 53, 211] : [255, 210, 248];
+    ctx.clearRect(0, 0, W, H);
+    ctx.lineCap = "round"; ctx.lineJoin = "round";
+
+    /* --- build plate --- */
+    const plateY = -HALF - 0.03;
+    const [pcx, pcy] = project(0, plateY, 0);
+    const glowR = scale * 1.1;
+    const pg = ctx.createRadialGradient(pcx, pcy, 0, pcx, pcy, glowR);
+    pg.addColorStop(0, `rgba(36,91,255,${0.28 + 0.12 * pulse})`); pg.addColorStop(1, "rgba(36,91,255,0)");
+    ctx.save(); ctx.translate(pcx, pcy); ctx.scale(1, Math.max(0.15, Math.abs(st)) * 0.9); ctx.translate(-pcx, -pcy);
+    ctx.fillStyle = pg; ctx.beginPath(); ctx.arc(pcx, pcy, glowR, 0, TAU); ctx.fill(); ctx.restore();
+    for (let k = 1; k <= 4; k++) {
+      const R = 0.38 * k; ctx.beginPath();
+      for (let s = 0; s <= 64; s++) { const a = s / 64 * TAU, q = project(Math.cos(a) * R, plateY, Math.sin(a) * R); s ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); }
+      ctx.strokeStyle = `rgba(0,245,255,${0.16 - k * 0.025})`; ctx.lineWidth = 1; ctx.stroke();
+    }
+    ctx.strokeStyle = "rgba(36,91,255,0.10)";
+    ctx.beginPath();
+    for (let i = -7; i <= 7; i++) {
+      const L = 1.55, g = i * 0.22;
+      let a1 = project(g, plateY, -L), b1 = project(g, plateY, L), a2 = project(-L, plateY, g), b2 = project(L, plateY, g);
+      ctx.moveTo(a1[0], a1[1]); ctx.lineTo(b1[0], b1[1]); ctx.moveTo(a2[0], a2[1]); ctx.lineTo(b2[0], b2[1]);
+    }
+    ctx.stroke();
+
+    ctx.globalAlpha = fade;
+    const top = Math.min(printed, RINGS - 1);
+    for (let r = 0; r <= top; r++) projectRing(r);
+
+    /* --- G-code preview of what is still to print --- */
+    if (printing) {
+      ctx.setLineDash([1.5, 7]); ctx.strokeStyle = LIGHT ? "rgba(10,20,60,0.16)" : "rgba(255,255,255,0.08)"; ctx.lineWidth = 1;
+      for (let r = printed + 6; r < RINGS; r += 7) {
+        projectRing(r); ctx.beginPath(); const o = proj[r];
+        for (let s = 0; s <= SEG; s += 2) s ? ctx.lineTo(o[s * 3], o[s * 3 + 1]) : ctx.moveTo(o[0], o[1]);
+        ctx.stroke();
+      }
+      ctx.setLineDash([]);
+    }
+
+    if (printed > 0) {
+      /* --- back walls (seen through the shell) --- */
+      ctx.lineWidth = 0.8;
+      for (let r = 0; r < printed; r++) { ctx.beginPath(); strokeSide(r, false); ctx.strokeStyle = rgba(geo[r].col, LIGHT ? 0.18 : 0.12); ctx.stroke(); }
+
+      /* --- solid body: fill silhouette to occlude the back --- */
+      const left = [], right = [];
+      for (let r = 0; r < printed; r += 2) {
+        const o = proj[r]; let mn = 0, mx = 0;
+        for (let s = 1; s <= SEG; s++) { if (o[s * 3] < o[mn * 3]) mn = s; if (o[s * 3] > o[mx * 3]) mx = s; }
+        left.push(o[mn * 3], o[mn * 3 + 1]); right.push(o[mx * 3], o[mx * 3 + 1]);
+      }
+      if (right.length >= 4) {
+        ctx.beginPath(); ctx.moveTo(right[0], right[1]);
+        for (let i = 2; i < right.length; i += 2) ctx.lineTo(right[i], right[i + 1]);
+        for (let i = left.length - 2; i >= 0; i -= 2) ctx.lineTo(left[i], left[i + 1]);
+        ctx.closePath();
+        const yb = right[1], yt = right[right.length - 1];
+        const fg = ctx.createLinearGradient(0, yb, 0, yt);
+        fg.addColorStop(0, LIGHT ? "rgba(236,242,250,0.9)" : "rgba(6,10,22,0.86)"); fg.addColorStop(1, LIGHT ? "rgba(250,240,250,0.9)" : "rgba(14,6,20,0.86)");
+        ctx.fillStyle = fg; ctx.fill();
+      }
+
+      /* --- front layer lines: glow pass + crisp pass --- */
+      for (let pass = 0; pass < 2; pass++) {
+        ctx.lineWidth = pass ? 0.95 : 3.2;
+        for (let r = 0; r < printed; r++) {
+          const heat = printing ? Math.max(0, 1 - (P - r) / 12) : 0;
+          const col = heat ? mix(geo[r].col, HOT, heat * 0.85) : geo[r].col;
+          const a = pass ? (LIGHT ? 0.85 : 0.62) + 0.3 * heat + 0.25 * pulse : 0.07 + 0.12 * heat + 0.08 * pulse;
+          ctx.beginPath(); strokeSide(r, true); ctx.strokeStyle = rgba(col, Math.min(1, a)); ctx.stroke();
+        }
+      }
+
+      /* --- twisted ribs on the front --- */
+      ctx.lineWidth = 1.1;
+      for (let k = 0; k < RIBS; k++) {
+        let pen = false; ctx.beginPath();
+        for (let r = 0; r < printed; r += 2) {
+          const t = geo[r].t, a = (Math.PI / 2 - t * TWIST + TAU * k) / RIBS;
+          const rr = radius(t, a) * 1.004, q = project(Math.cos(a) * rr, geo[r].y, Math.sin(a) * rr);
+          if (q[2] < 0) { pen ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); pen = true; } else pen = false;
+        }
+        ctx.strokeStyle = LIGHT ? `rgba(10,20,60,${0.2 + 0.1 * pulse})` : `rgba(255,255,255,${0.16 + 0.15 * pulse})`; ctx.stroke();
+      }
+
+      /* --- rim highlight on the top layer --- */
+      const rt = printed - 1;
+      ctx.beginPath(); const o = proj[rt];
+      for (let s = 0; s <= SEG; s++) s ? ctx.lineTo(o[s * 3], o[s * 3 + 1]) : ctx.moveTo(o[0], o[1]);
+      ctx.strokeStyle = printing ? (LIGHT ? "rgba(255,53,211,0.7)" : "rgba(255,190,245,0.55)") : `rgba(255,53,211,${0.55 + 0.4 * pulse})`;
+      ctx.lineWidth = printing ? 1.1 : 1.6; ctx.shadowColor = "#FF35D3"; ctx.shadowBlur = printing ? 6 : 10 + 14 * pulse;
+      ctx.stroke(); ctx.shadowBlur = 0;
+    }
+
+    /* --- next layer fades in smoothly (time-lapse look) --- */
+    if (printed < RINGS && frac > 0.001) {
+      const r = printed; projectRing(r);
+      ctx.beginPath(); strokeSide(r, false); ctx.strokeStyle = rgba(HOT, 0.12 * frac); ctx.lineWidth = 0.8; ctx.stroke();
+      ctx.beginPath(); strokeSide(r, true);
+      ctx.strokeStyle = rgba(LIGHT ? HOT : [255, 225, 250], 0.9 * frac); ctx.lineWidth = 1.2; ctx.shadowColor = "#FF35D3"; ctx.shadowBlur = 10;
+      ctx.stroke(); ctx.shadowBlur = 0;
+    }
+
+    /* --- print head parked beside the object, rising with Z (like a real time-lapse) --- */
+    if (P < RINGS - 0.01 || holding) {
+      const zi = Math.min(RINGS - 1, printed), zy = geo[zi].y + (printed < RINGS ? frac : 0) * (2 * HALF / (RINGS - 1));
+      const [, py] = project(0, zy, 0);
+      const hx = Math.min(cx + scale * 1.08, W - 70), gy = py - 26;
+      const headA = holding ? Math.max(0, 1 - (c - T_PRINT) / 0.8) : 1;
+      ctx.globalAlpha = headA;
+      const rail = ctx.createLinearGradient(cx - scale * 2.1, 0, cx + scale * 2.1, 0);
+      rail.addColorStop(0, "rgba(0,245,255,0)"); rail.addColorStop(0.5, "rgba(0,245,255,0.28)"); rail.addColorStop(1, "rgba(0,245,255,0)");
+      ctx.strokeStyle = rail; ctx.lineWidth = 1.2;
+      ctx.beginPath(); ctx.moveTo(cx - scale * 2.1, gy); ctx.lineTo(cx + scale * 2.1, gy); ctx.moveTo(cx - scale * 2.1, gy - 6); ctx.lineTo(cx + scale * 2.1, gy - 6); ctx.stroke();
+      const ff = ctx.createLinearGradient(0, 0, 0, gy - 14);
+      ff.addColorStop(0, "rgba(255,53,211,0)"); ff.addColorStop(1, "rgba(255,53,211,0.4)");
+      ctx.strokeStyle = ff; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.moveTo(hx + 14, 0); ctx.quadraticCurveTo(hx + 26, gy - 60, hx, gy - 16); ctx.stroke();
+      ctx.fillStyle = LIGHT ? "#FFFFFF" : "rgba(10,12,20,0.95)"; ctx.strokeStyle = LIGHT ? "rgba(10,11,20,0.55)" : "rgba(255,255,255,0.65)"; ctx.lineWidth = 1.2;
+      ctx.beginPath(); ctx.roundRect ? ctx.roundRect(hx - 15, gy - 18, 30, 18, 4) : ctx.rect(hx - 15, gy - 18, 30, 18); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = "rgba(0,245,255,0.9)"; ctx.fillRect(hx - 9, gy - 11, 3, 3);
+      ctx.fillStyle = "rgba(255,53,211,0.9)"; ctx.fillRect(hx - 3, gy - 11, 3, 3);
+      ctx.beginPath(); ctx.moveTo(hx - 6, gy); ctx.lineTo(hx + 6, gy); ctx.lineTo(hx + 1.5, gy + 9); ctx.lineTo(hx - 1.5, gy + 9); ctx.closePath();
+      ctx.fillStyle = "rgba(40,44,60,1)"; ctx.fill(); ctx.stroke();
+      ctx.shadowColor = "#FF35D3"; ctx.shadowBlur = 14; ctx.fillStyle = "rgba(255,200,245,0.9)";
+      ctx.beginPath(); ctx.arc(hx, gy + 10, 1.8, 0, TAU); ctx.fill(); ctx.shadowBlur = 0;
+      // Z-height readout
+      ctx.font = "500 10px 'JetBrains Mono', monospace"; ctx.fillStyle = LIGHT ? "rgba(10,11,20,0.5)" : "rgba(255,255,255,0.45)";
+      ctx.textAlign = "center"; ctx.fillText(`Z ${(((zy + HALF) / (2 * HALF)) * 120).toFixed(1)} mm`, hx, gy - 26); ctx.textAlign = "start";
+      ctx.globalAlpha = 1;
+    }
+
+    ctx.globalAlpha = 1;
+    if (!reduce) requestAnimationFrame(draw);
+  };
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(canvas);
+  requestAnimationFrame(draw);
+
+  /* ================= SMOOTH SCROLL + HERO PARALLAX ================= */
+  const heroInner = document.querySelector(".hero-inner");
+  const heroParallax = y => {
+    if (reduce || y > window.innerHeight * 1.2) return;
+    const p = y / window.innerHeight;
+    heroInner.style.transform = `translate3d(0, ${y * 0.35}px, 0)`;
+    heroInner.style.opacity = String(Math.max(0, 1 - p * 1.3));
+    canvas.style.transform = `translate3d(0, ${y * 0.15}px, 0)`;
+  };
+
+  if (window.Lenis && !reduce) {
+    lenis = new Lenis({ duration: 1.25, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true, wheelMultiplier: 0.9 });
+    const raf = time => { lenis.raf(time); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+    lenis.on("scroll", ({ scroll }) => heroParallax(scroll));
+    document.addEventListener("click", e => {
+      const a = e.target.closest('a[href^="#"]'); if (!a) return;
+      const id = a.getAttribute("href");
+      if (id.length < 2) return;
+      const target = document.querySelector(id);
+      if (!target) return;
+      e.preventDefault();
+      lenis.scrollTo(id === "#start" ? 0 : target, { offset: 0, duration: 1.4 });
+      history.replaceState(null, "", id);
+    });
+  } else {
+    window.addEventListener("scroll", () => requestAnimationFrame(() => heroParallax(window.scrollY)), { passive: true });
+  }
+});
+</script>
+</body>
+</html>
